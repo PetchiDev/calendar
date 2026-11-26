@@ -9,8 +9,3 @@ __pycache__
 tsconfig.tsbuildinfo
 backups
 public/media/videos/**/raw.mp4
-
-# Deity images taken from the source PDF. Rights are not confirmed, so they stay out of the repository.
-public/images/temples/srirangam/deity-*.webp
-public/images/temples/kanchi/deity-*.webp
-public/images/temples/tirumala/deity-*.webp
