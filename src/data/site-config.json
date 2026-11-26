@@ -1,5 +1,17 @@
 {
   "contactEmail": "",
   "contactPhone": "",
-  "contactAddress": ""
+  "contactAddress": "",
+  "emailjs": {
+    "serviceId": "service_9mu9zga",
+    "templateId": "",
+    "publicKey": "2RmkZ-_jLuKsopbz7"
+  },
+  "donation": {
+    "upiId": "maaranfamily22-4@okaxis",
+    "upiLink": "upi://pay?pa=maaranfamily22-4@okaxis&pn=mech%20maaran&aid=uGICAgIC17JHDEA",
+    "qr": "/images/donate/upi-qr.png",
+    "qrWidth": 720,
+    "qrHeight": 809
+  }
 }

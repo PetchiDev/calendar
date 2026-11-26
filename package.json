@@ -11,6 +11,7 @@
     "videos": "node scripts/generate-videos.ts"
   },
   "dependencies": {
+    "@emailjs/browser": "^5.0.3",
     "@fontsource/cinzel-decorative": "^5.3.0",
     "@fontsource/cormorant-garamond": "^5.3.0",
     "@fontsource/lora": "^5.3.0",

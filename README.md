@@ -16,6 +16,8 @@ npm run preview
 
 Node 22.13 or newer is required (the video script is TypeScript run directly by Node).
 
+If the pages look unstyled after you switch git branches, stop `npm run dev` and start it again. The dev server can keep serving the old stylesheet.
+
 Open `/?assets` to see every emblem and the Chakra badge at 40, 80 and 160 px on one page.
 
 ## Pages
@@ -27,7 +29,7 @@ Open `/?assets` to see every emblem and the Chakra badge at 40, 80 and 160 px on
 | `/divya-desams` | The 108 Divya Desams by region, with search |
 | `/alwars-acharyas` | The twelve Azhwars, six acharyas and every other thirunakshatram in the calendar |
 | `/slokas` | Thaniyans, pasurams and slokas with meanings |
-| `/contact` | Contact form |
+| `/contact` | Contact form and the donation QR |
 
 `/?date=2027-01-14` opens the calendar on that day.
 
@@ -35,7 +37,7 @@ The site is a single-page app, so the web server must send `index.html` for ever
 
 ## Stack
 
-React 18, Vite, TypeScript, Tailwind CSS 4, React Router (pages), Zustand (state), React Hook Form (contact form), Radix UI (dialog, select, toggle group, scroll area, collapsible), Motion (date panel), GSAP core (the opening door sequence only), React Three Fiber and drei (floating lamps and gold dust in the background).
+React 18, Vite, TypeScript, Tailwind CSS 4, React Router (pages), Zustand (state), React Hook Form and EmailJS (contact form), Radix UI (dialog, select, toggle group, scroll area, collapsible), Motion (date panel), GSAP core (the opening door sequence only), React Three Fiber and drei (floating lamps and gold dust in the background).
 
 Scrolling is the browser's own. There is no smooth-scroll library and no scroll-driven pinning.
 
@@ -69,9 +71,18 @@ Scrolling is the browser's own. There is no smooth-scroll library and no scroll-
 | `src/data/alwars.ts` | The Azhwars and acharyas: birthplace, thirunakshatram, works, a short note in both languages. |
 | `src/data/slokas.ts` | The verses, their transliteration and meanings. |
 | `src/data/audio-manifest.json` | Audio for the verses. Add `"verse-id": "/media/audio/file.mp3"` under `tracks` and a player appears on that verse. It is empty now. |
-| `src/data/site-config.json` | Contact email, phone and address. The contact form stays switched off until `contactEmail` is filled in. |
+| `src/data/site-config.json` | EmailJS settings for the contact form, the UPI ID and QR picture for donations, and an optional phone and address. |
 
-The contact form does not send anything by itself. It opens the visitor's email app with the message filled in.
+## Contact form and donations
+
+The contact form sends through EmailJS straight from the browser. `emailjs` in `src/data/site-config.json` holds the service ID, the template ID and the public key. The form stays switched off until all three are filled in.
+
+- Only the **public** key belongs in this project. Never put the EmailJS private key in the code, in `site-config.json` or in git. The website does not need it.
+- The form sends these values, so the EmailJS template can use any of them: `{{name}}`, `{{email}}`, `{{title}}`, `{{message}}`, `{{time}}`, and the same values again as `{{from_name}}`, `{{user_name}}`, `{{from_email}}`, `{{user_email}}`, `{{reply_to}}`, `{{subject}}` and `{{topic}}`.
+- The address the messages go to is set in the EmailJS template, not in this project.
+- The form allows one message every 30 seconds per browser and has a hidden field that stops simple spam robots. If your EmailJS plan offers it, also restrict sending to the site's own domain in the EmailJS security settings.
+
+The donation card on the Contact page shows `public/images/donate/upi-qr.png` and the UPI ID from `donation` in `site-config.json`. To change them, replace the picture and edit that entry. On phones the card also shows a button that opens the visitor's UPI app.
 
 ## Design rules
 
@@ -188,7 +199,7 @@ Not checked: real phones, Safari, Firefox, screen readers.
 - Next.js. The site uses Vite and React Router.
 - A map of the Divya Desams. The page is a list.
 - Audio for the verses. The player is ready; there are no recordings.
-- The contact email. The form is switched off until one is added to `src/data/site-config.json`.
+- The EmailJS template ID. The contact form is switched off until it is added to `src/data/site-config.json`.
 - Background videos. The script is ready; it needs a video provider's key.
 - Year wheel, nakshatra strip, personal thirunakshatram reminder, share-as-image and temple bell sound.
 
