@@ -6,6 +6,8 @@ export const scrollToEl = (el: Element | null | undefined, immediate = false) =>
 
 export const scrollToId = (id: string, immediate = false) => scrollToEl(document.getElementById(id), immediate);
 
+export const scrollToTop = (immediate = false) => window.scrollTo({ top: 0, behavior: immediate || reducedMotion() ? 'instant' : 'smooth' });
+
 export const GOTO_TODAY = 'svdp:goto-today';
 
 export const gotoTodayMonth = () => window.dispatchEvent(new CustomEvent(GOTO_TODAY));

@@ -1,6 +1,6 @@
 # Vaikuntha Calendar
 
-A Sri Vaishnava devotional calendar in Tamil and English. It covers Karthigai 2026 to Panguni 2028 (17 Nov 2026 to 13 Apr 2028): every utsavam, Ekadasi and Azhwar or Acharyan thirunakshatram at Srirangam, Kanchi, Tirumala and the other divya desams named in the source calendar.
+A Sri Vaishnava devotional portal in Tamil and English. Its calendar covers Karthigai 2026 to Panguni 2028 (17 Nov 2026 to 13 Apr 2028): every utsavam, Ekadasi and Azhwar or Acharyan thirunakshatram at Srirangam, Kanchi, Tirumala and the other divya desams named in the source calendar.
 
 ## Run it
 
@@ -16,11 +16,26 @@ npm run preview
 
 Node 22.13 or newer is required (the video script is TypeScript run directly by Node).
 
-Open `/?assets` to see every emblem, the Garudazhwar artwork and the Chakra badge at 40, 80 and 160 px on one page.
+Open `/?assets` to see every emblem and the Chakra badge at 40, 80 and 160 px on one page.
+
+## Pages
+
+| Address | Page |
+| --- | --- |
+| `/` | Home: hero, festival countdown, Today's Darshan, the calendar, Garuda Sevai days |
+| `/festivals` | Every event in the calendar, with filters for date, type, temple and a search box |
+| `/divya-desams` | The 108 Divya Desams by region, with search |
+| `/alwars-acharyas` | The twelve Azhwars, six acharyas and every other thirunakshatram in the calendar |
+| `/slokas` | Thaniyans, pasurams and slokas with meanings |
+| `/contact` | Contact form |
+
+`/?date=2027-01-14` opens the calendar on that day.
+
+The site is a single-page app, so the web server must send `index.html` for every address. `public/.htaccess` does this on Apache and LiteSpeed hosts, and `public/_redirects` does it on Netlify-style hosts. Other hosts need the same rule set up by hand.
 
 ## Stack
 
-React 18, Vite, TypeScript, Tailwind CSS 4, Zustand (state), Radix UI (dialog, select, toggle group, scroll area, collapsible), Motion (date panel), GSAP core (the opening door sequence only), React Three Fiber and drei (the background gopuram scene only).
+React 18, Vite, TypeScript, Tailwind CSS 4, React Router (pages), Zustand (state), React Hook Form (contact form), Radix UI (dialog, select, toggle group, scroll area, collapsible), Motion (date panel), GSAP core (the opening door sequence only), React Three Fiber and drei (floating lamps and gold dust in the background).
 
 Scrolling is the browser's own. There is no smooth-scroll library and no scroll-driven pinning.
 
@@ -28,20 +43,35 @@ Scrolling is the browser's own. There is no smooth-scroll library and no scroll-
 
 | Path | Contents |
 | --- | --- |
+| `src/app.tsx` | Routes, header, footer, backdrop, intro and the date panel. |
+| `src/pages/` | One file per page. |
 | `src/components/landing/` | Temple-door intro, hero, flower shower, Garuda Sevai section. The opening invocation and verse are the `INVOCATION` and `VERSE` lists in `temple-hero.tsx`. |
-| `src/components/art/garudazhwar.tsx` | Garudazhwar drawn in code as a Tanjore-style SVG: human form, Anjali Hastam, kireedam, Thiruman, wings behind the shoulders. |
-| `src/components/emblems/emblems.tsx` | Thiruman, Shanku, Chakra, Kuthuvilakku, gopuram crest, lotus, Thiruvadi, moon phase, bell. |
-| `src/lib/chakra.ts` | The Sudarshana Chakra, generated once (16 flames in a loop) and shared by every date badge. |
+| `src/components/layout/` | Header with the menu, footer, back-to-top, page heading, temple photo backdrop. |
+| `src/components/art/garuda-vahanam.tsx` | The picture of Sri Maha Vishnu on Garudazhwar used in the hero and the Garuda Sevai section. |
+| `src/components/emblems/emblems.tsx` | Thiruman, Shanku, Chakra, Kuthuvilakku, gopuram crest, lotus, Thiruvadi, moon phase, bell. All drawn in code. |
+| `src/lib/chakra.ts` | The round Sudarshana Chakra behind each date number, generated once (16 flames in a loop). |
 | `src/components/calendar/` | Month leaves, day cells, Today's Darshan card, festival countdown, filters, upcoming list, legend. |
 | `src/components/panel/` | Date and month detail panel, temple cards, images, actions. |
-| `src/components/layout/` | Header, footer, back-to-top. |
-| `src/components/scene/` | Background gopurams, floating diyas and gold dust. |
+| `src/components/scene/` | Floating diyas and gold dust. |
 | `src/components/ui/temple-video.tsx` | Background video slot. Shows nothing until a video is listed in the manifest. |
 | `src/lib/sun.ts` | Sunrise, sunset, Rahu kalam, Yamagandam and Kuligai for Chennai. |
 | `src/styles/` | `tokens.css` holds the colours and fonts. `globals.css` holds the component styles. |
-| `src/data/` | Generated JSON. Do not edit by hand; see below. |
+| `src/data/` | Calendar JSON (generated, do not edit by hand) and the page content files listed below. |
 | `src/lib/i18n.ts` | Interface text in English and Tamil. |
 | `scripts/` | The data pipeline and the video generator. |
+| `screenshots/` | Pictures of every page at desktop, tablet and phone size. |
+
+## Page content you can edit
+
+| File | What it holds |
+| --- | --- |
+| `src/data/divya-desams.ts` | The 108 Divya Desams: name, Tamil name, place, Perumal, Thayar. |
+| `src/data/alwars.ts` | The Azhwars and acharyas: birthplace, thirunakshatram, works, a short note in both languages. |
+| `src/data/slokas.ts` | The verses, their transliteration and meanings. |
+| `src/data/audio-manifest.json` | Audio for the verses. Add `"verse-id": "/media/audio/file.mp3"` under `tracks` and a player appears on that verse. It is empty now. |
+| `src/data/site-config.json` | Contact email, phone and address. The contact form stays switched off until `contactEmail` is filled in. |
+
+The contact form does not send anything by itself. It opens the visitor's email app with the message filled in.
 
 ## Design rules
 
@@ -57,6 +87,13 @@ Tithi, nakshatram, Tamil date and events come from the source calendar.
 Sunrise, sunset, Rahu kalam, Yamagandam and Kuligai are **calculated**, not taken from the source. `src/lib/sun.ts` works out sunrise and sunset for Chennai, then splits the daytime into eight equal parts in the usual weekday order. The calculated sunrise matches the source's parana start time to within 2 minutes on 28 of its 35 Ekadasis; on the other 7 the source gives a later parana time. The times are for Chennai only.
 
 Yogam and karanam are not in the source, so the site does not show them.
+
+## Where the page content comes from
+
+- **108 Divya Desams:** the order, places and Perumal and Thayar names follow the table on Wikipedia's "Divya Desam" page, read on 26 Nov 2026. Other lists number the temples differently. The Tamil names were typed from the traditional list and need a reader's check.
+- **Azhwars and acharyas:** birthplaces, thirunakshatrams and works are the traditional ones, written from general knowledge. The dates shown under each name come from the source calendar.
+- **Slokas and pasurams:** the verse text was typed from memory. **Have a learned reader check every verse against a printed book before public release.**
+- The source calendar prints a few names across two lines, so the data holds them as two events on the same day: "Periya" and "Nambi", "Swami Vedanta" and "Desikar", "Sri Ramanuja" and "(Emperumanar)", "Andal" and "(Thiruvadipooram)". The Azhwars page joins them. The calendar and the date panel still show them as two entries.
 
 ## Background videos
 
@@ -83,9 +120,9 @@ Until a scene is in the manifest, that section keeps its still background. With 
 
 Review every generated clip before publishing. Reject any clip that shows a bird-shaped Garuda, a wrong Thiruman, text or a recognisable face.
 
-## Updating the data
+## Updating the calendar data
 
-The JSON in `src/data` is generated from the calendar PDF, so no date in the app is hand-typed.
+The calendar JSON in `src/data` is generated from the calendar PDF, so no date in the app is hand-typed.
 
 ```bash
 python -I scripts/extract_calendar.py path/to/calendar.pdf path/to/raw_dir
@@ -109,10 +146,14 @@ Events the source calendar does not assign to a temple keep `temple_id: null` an
 
 ## Image credits and rights
 
-Every image shows a credit line, and the guidelines below apply to anything you add.
+Every temple image shows a credit line, and the guidelines below apply to anything you add.
 
+- **Site backdrop:** the photo of the Srirangam gopurams behind every page is by Rupesh Maurya, CC BY-SA 4.0, from Wikimedia Commons. The credit and link are in the footer.
+- **Sri Maha Vishnu on Garudazhwar** (`public/images/art/vishnu-garuda-*.webp`): supplied by the site owner on 26 Nov 2026. Its artist, source and licence are not recorded, so **confirm the rights before publishing the site publicly**. The supplied file was 491 by 583 pixels; the white background was removed and a doubled copy was made. A larger original would look sharper on big screens.
+- **Shanku and Chakra emblems** are drawn in code, following a reference picture the site owner supplied.
 - **Temple photos** come from Wikimedia Commons through `scripts/fetch_media.py`. It keeps only freely licensed files and records the author, licence and source page. The script takes photos from the Wikipedia article named in the seed file, so review new results by eye: those articles can include pictures of other temples. Add any wrong file to `FOREIGN` or `SKIP_BY_TEMPLE`.
-- **Deity images of Srirangam, Kanchi and Tirumala** were extracted from the supplied PDF by `scripts/pdf_deity_images.py`. The PDF does not name the artist, so **confirm the rights before publishing the site publicly**.- **All other temples** show a Shanku, Thiruman and Chakra emblem drawn for this project, because no licensed deity image has been found for them. Photography is not permitted in many sanctums, so add an image only when its source and permission are clear. Set `deity_image` in `temples.media.json`.
+- **Deity images of Srirangam, Kanchi and Tirumala** were extracted from the supplied PDF by `scripts/pdf_deity_images.py`. The PDF does not name the artist, so **confirm the rights before publishing the site publicly**.
+- **All other temples** show a Shanku, Thiruman and Chakra emblem drawn for this project, because no licensed deity image has been found for them. Photography is not permitted in many sanctums, so add an image only when its source and permission are clear. Set `deity_image` in `temples.media.json`.
 - Do not hotlink Pinterest images. Use one only after the original creator's permission is confirmed, and record the credit and source link.
 
 ## Sourced facts still to complete
@@ -123,21 +164,33 @@ Every image shows a credit line, and the guidelines below apply to anything you 
 
 ## Translation
 
-The Tamil translation of the calendar text was machine-generated from the English. Have a Tamil Sri Vaishnava reader review it before public release.
+The Tamil translation of the calendar text and the page text was machine-generated from the English. Have a Tamil Sri Vaishnava reader review it before public release. On the Divya Desams page the Perumal, Thayar and place names are shown in English letters in both languages.
 
 ## Accessibility and motion
 
 - Arrow keys move between dates, Enter opens the date panel, Esc closes it.
 - The door intro plays once per browser session and has a Skip button. The replay button in the header and the link in the footer play it again.
 - With `prefers-reduced-motion` there is no door intro, no flower shower, no leaf tilt and no spinning Chakra.
-- Without WebGL the background scene is left out and everything else still works.
+- Without WebGL the floating lamps are left out and everything else still works.
+
+## Checks that were run
+
+All in headless Edge on Windows, in English and Tamil:
+
+- Every page at 21 screen sizes from 320 by 568 to 2560 by 1440, including three phone landscape sizes: no sideways scroll, nothing outside the screen, no cut-off text, no tap target under 24 px, header fits.
+- Layout shift on load and while scrolling: 0.00 on every page at desktop and phone size.
+- The calendar: no blank month while scrolling, and the Chakra badge is a true circle at every cell size.
+
+Not checked: real phones, Safari, Firefox, screen readers.
 
 ## Not built yet
 
-- Separate pages for Festivals, the 108 Divya Desams, Alwars and Acharyas, Slokas with audio, and Contact. The site is one page.
-- A photoreal Garudazhwar image and the background videos. Both need an image or video generator and a person to review the results.
+- Next.js. The site uses Vite and React Router.
+- A map of the Divya Desams. The page is a list.
+- Audio for the verses. The player is ready; there are no recordings.
+- The contact email. The form is switched off until one is added to `src/data/site-config.json`.
+- Background videos. The script is ready; it needs a video provider's key.
 - Year wheel, nakshatra strip, personal thirunakshatram reminder, share-as-image and temple bell sound.
-- Testing on real phones and in Safari.
 
 ## Accuracy note
 

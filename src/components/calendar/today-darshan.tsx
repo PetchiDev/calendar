@@ -42,7 +42,7 @@ export const FestivalRibbon = () => {
 const Row = ({ label, value }: { label: string; value: string }) => (
   <div className="flex items-baseline justify-between gap-3 border-b border-gold/15 py-1">
     <dt className="text-xs text-muted">{label}</dt>
-    <dd className="text-right text-sm">{value}</dd>
+    <dd className="whitespace-nowrap text-right text-sm">{value}</dd>
   </div>
 );
 
@@ -79,7 +79,7 @@ export const TodayDarshan = () => {
 
   return (
     <section id="today" className="relative z-10 mx-auto w-full max-w-[1500px] px-3 pt-[var(--space-section)] md:px-6" aria-labelledby="today-title">
-      <div className="silk grid gap-6 p-5 md:grid-cols-[auto_minmax(0,1fr)_auto] md:items-center md:gap-8 md:p-8">
+      <div className="silk grid grid-cols-1 gap-6 p-5 md:p-8 lg:grid-cols-[auto_minmax(0,1fr)_auto] lg:items-center lg:gap-8">
         <div className="relative mx-auto grid h-40 w-40 shrink-0 place-items-center md:h-48 md:w-48">
           <Chakra spin="fast" className="absolute inset-0 w-full" style={{ filter: 'drop-shadow(0 0 12px rgb(255 179 71 / 0.75))' }} />
           <div className="relative flex h-[52%] w-[52%] flex-col items-center justify-center rounded-full bg-maroon/90 text-center ring-1 ring-gold">
@@ -96,7 +96,7 @@ export const TodayDarshan = () => {
             <MoonPhase phase={moonPhaseOf(day.t)} size={16} />
             {lang === 'ta' ? day.tmt : day.tm} {day.td} · {lang === 'ta' ? day.nt : day.n} · {tithiLabel(day.t, lang)}
           </p>
-          <dl className="mt-3 grid gap-x-8 sm:grid-cols-2">
+          <dl className="mt-3 grid grid-cols-[repeat(auto-fit,minmax(min(100%,15rem),1fr))] gap-x-8">
             <Row label={t('sunrise')} value={time(clock(windows.sunrise))} />
             <Row label={t('sunset')} value={time(clock(windows.sunset))} />
             <Row label={t('rahuKalam')} value={time(clockRange(windows.rahu))} />
@@ -120,7 +120,7 @@ export const TodayDarshan = () => {
               {t('openDay')}
             </button>
             {month ? (
-              <button type="button" className="btn-chip text-left" onClick={() => openStory(day.m)}>
+              <button type="button" className="btn-chip flex-wrap text-left" onClick={() => openStory(day.m)}>
                 <span className="text-muted">{t('divyaOfMonth')}:</span>
                 <span className="text-gold-light">{lang === 'ta' ? month.divya_desam.name_ta || month.divya_desam.name : month.divya_desam.name}</span>
                 <span className="hidden text-muted sm:inline">· {pick(month.divya_desam, 'perumal', lang).split(/[;(,]/)[0]}</span>

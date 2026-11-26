@@ -1,30 +1,39 @@
-import { lazy, Suspense, useCallback, useEffect, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react';
+import { BrowserRouter, Route, Routes, useLocation, useNavigate } from 'react-router-dom';
 import { dayMap } from '@/lib/calendar-data';
-import { readStore, reducedMotion, scrollToId, writeStore } from '@/lib/scroll';
+import { readStore, reducedMotion, scrollToId, scrollToTop, writeStore } from '@/lib/scroll';
 import { useCalendarStore } from '@/store/use-calendar-store';
 import { useReducedMotion } from '@/hooks/use-reduced-motion';
 import { useWebGL } from '@/hooks/use-webgl';
 import { preloadWhenIdle } from '@/lib/preload';
-import { VaishnavaCalendar } from '@/components/calendar/vaishnava-calendar';
-import { FestivalRibbon, TodayDarshan } from '@/components/calendar/today-darshan';
-import { GarudaSevai } from '@/components/landing/garuda-sevai';
-import { TempleHero } from '@/components/landing/temple-hero';
 import { TempleIntro } from '@/components/landing/temple-intro';
+import { PageLoader } from '@/components/layout/page-shell';
 import { SiteHeader } from '@/components/layout/site-header';
 import { BackToTop, SiteFooter } from '@/components/layout/site-footer';
+import { TempleBackdrop } from '@/components/layout/temple-backdrop';
 import { ErrorBoundary } from '@/components/ui/error-boundary';
+import { HomePage } from '@/pages/home-page';
 
 const AmbientScene = lazy(() => import('@/components/scene/ambient-scene'));
 const DateDetailPanel = lazy(() => import('@/components/panel/date-detail-panel'));
+const FestivalsPage = lazy(() => import('@/pages/festivals-page'));
+const DivyaDesamsPage = lazy(() => import('@/pages/divya-desams-page'));
+const AlwarsPage = lazy(() => import('@/pages/alwars-page'));
+const SlokasPage = lazy(() => import('@/pages/slokas-page'));
+const ContactPage = lazy(() => import('@/pages/contact-page'));
+const NotFoundPage = lazy(() => import('@/pages/not-found-page'));
 
 const INTRO_KEY = 'svdp.intro';
 
 const shouldPlayIntro = () => {
   const deep = new URLSearchParams(window.location.search).get('date');
-  return !readStore('session', INTRO_KEY) && !reducedMotion() && !(deep && dayMap.has(deep));
+  return window.location.pathname === '/' && !readStore('session', INTRO_KEY) && !reducedMotion() && !(deep && dayMap.has(deep));
 };
 
-export default function App() {
+const Shell = () => {
+  const location = useLocation();
+  const navigate = useNavigate();
+  const home = location.pathname === '/';
   const lang = useCalendarStore((s) => s.lang);
   const reduced = useReducedMotion();
   const webgl = useWebGL();
@@ -32,6 +41,7 @@ export default function App() {
   const [introRun, setIntroRun] = useState(0);
   const [petals, setPetals] = useState(() => !intro);
   const [sceneReady, setSceneReady] = useState(false);
+  const lastKey = useRef(location.key);
 
   useEffect(() => {
     document.documentElement.lang = lang;
@@ -44,6 +54,19 @@ export default function App() {
     });
     return () => cancelAnimationFrame(raf);
   }, []);
+
+  useEffect(() => {
+    if (lastKey.current === location.key) return undefined;
+    lastKey.current = location.key;
+    useCalendarStore.setState({ selectedDate: null, storyMonthId: null });
+    const target = (location.state as { scrollTo?: string } | null)?.scrollTo;
+    if (!target) {
+      scrollToTop(true);
+      return undefined;
+    }
+    const raf = requestAnimationFrame(() => scrollToId(target, true));
+    return () => cancelAnimationFrame(raf);
+  }, [location.key, location.state]);
 
   useEffect(() => {
     const root = document.documentElement;
@@ -76,18 +99,19 @@ export default function App() {
 
   const replayIntro = useCallback(() => {
     if (reducedMotion()) return;
-    scrollToId('home', true);
+    if (window.location.pathname !== '/') navigate('/');
+    scrollToTop(true);
     useCalendarStore.setState({ selectedDate: null, storyMonthId: null });
     setPetals(false);
     setIntroRun((n) => n + 1);
     setIntro(true);
-  }, []);
+  }, [navigate]);
 
   const startPetals = useCallback(() => setPetals(true), []);
 
   return (
     <>
-      <div className="dawn-sky" aria-hidden="true" />
+      <TempleBackdrop hero={home} />
       {webgl && sceneReady && !reduced ? (
         <ErrorBoundary>
           <Suspense fallback={null}>
@@ -97,15 +121,23 @@ export default function App() {
       ) : null}
       <SiteHeader onReplay={replayIntro} />
       <main id="main">
-        <TempleHero petals={petals} />
-        <FestivalRibbon />
-        <TodayDarshan />
-        <VaishnavaCalendar />
-        <GarudaSevai />
+        <ErrorBoundary>
+          <Suspense fallback={<PageLoader />}>
+            <Routes>
+              <Route path="/" element={<HomePage petals={petals} />} />
+              <Route path="/festivals" element={<FestivalsPage />} />
+              <Route path="/divya-desams" element={<DivyaDesamsPage />} />
+              <Route path="/alwars-acharyas" element={<AlwarsPage />} />
+              <Route path="/slokas" element={<SlokasPage />} />
+              <Route path="/contact" element={<ContactPage />} />
+              <Route path="*" element={<NotFoundPage />} />
+            </Routes>
+          </Suspense>
+        </ErrorBoundary>
       </main>
       <SiteFooter onReplay={replayIntro} />
       <BackToTop />
-      {intro ? (
+      {intro && home ? (
         <ErrorBoundary fallback={<IntroFailed onDone={finishIntro} />}>
           <TempleIntro key={introRun} onDone={finishIntro} onPetals={startPetals} />
         </ErrorBoundary>
@@ -117,9 +149,17 @@ export default function App() {
       </ErrorBoundary>
     </>
   );
-}
+};
 
 const IntroFailed = ({ onDone }: { onDone: () => void }) => {
   useEffect(() => onDone(), [onDone]);
   return null;
 };
+
+export default function App() {
+  return (
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
+      <Shell />
+    </BrowserRouter>
+  );
+}

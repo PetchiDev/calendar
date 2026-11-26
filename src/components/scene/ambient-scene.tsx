@@ -4,40 +4,6 @@ import { AdaptiveDpr, PerformanceMonitor } from '@react-three/drei';
 import * as THREE from 'three';
 import { useMediaQuery } from '@/hooks/use-media-query';
 import { useReducedMotion } from '@/hooks/use-reduced-motion';
-import { createGopuramGeometry } from './gopuram';
-
-interface GopuramProps {
-  position: [number, number, number];
-  scale: number;
-  tiers: number;
-  factor: number;
-}
-
-const Gopuram = ({ position, scale, tiers, factor }: GopuramProps) => {
-  const group = useRef<THREE.Group>(null);
-  const geo = useMemo(() => createGopuramGeometry(tiers), [tiers]);
-  useEffect(
-    () => () => {
-      geo.stone.dispose();
-      geo.gold.dispose();
-    },
-    [geo],
-  );
-  useFrame(() => {
-    if (!group.current) return;
-    group.current.position.y = position[1] + Math.sin(window.scrollY * 0.00055) * factor;
-  });
-  return (
-    <group ref={group} position={position} scale={scale}>
-      <mesh geometry={geo.stone}>
-        <meshStandardMaterial color="#6b2a1c" roughness={0.82} metalness={0.15} flatShading />
-      </mesh>
-      <mesh geometry={geo.gold}>
-        <meshStandardMaterial color="#f2c55e" roughness={0.3} metalness={0.9} emissive="#6a4510" emissiveIntensity={0.7} />
-      </mesh>
-    </group>
-  );
-};
 
 const createSparkTexture = () => {
   const c = document.createElement('canvas');
@@ -217,15 +183,6 @@ const AmbientScene = () => {
         <directionalLight position={[8, 6, 10]} intensity={1.7} color="#ffcf8a" />
         <directionalLight position={[-10, 2, 6]} intensity={0.6} color="#ff8a4a" />
         {!reduced ? <Parallax /> : null}
-        {mobile ? (
-          <Gopuram position={[0, -9.5, -12]} scale={1.8} tiers={6} factor={1.1} />
-        ) : (
-          <>
-            <Gopuram position={[-17, -10, -8]} scale={1.75} tiers={7} factor={1.4} />
-            <Gopuram position={[17.5, -10.5, -12]} scale={1.65} tiers={6} factor={0.9} />
-            <Gopuram position={[0, -13, -30]} scale={2.6} tiers={7} factor={0.5} />
-          </>
-        )}
         <Diyas count={mobile ? 5 : 16} />
         <Dust count={mobile ? 120 : 400} />
       </Canvas>

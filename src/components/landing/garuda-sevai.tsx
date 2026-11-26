@@ -4,7 +4,7 @@ import { yearOf } from '@/lib/date-utils';
 import { useT } from '@/lib/i18n';
 import { shortDate } from '@/lib/tamil-date';
 import { useCalendarStore } from '@/store/use-calendar-store';
-import { Garudazhwar } from '@/components/art/garudazhwar';
+import { GarudaVahanam } from '@/components/art/garuda-vahanam';
 import { GarudazhwarIcon } from '@/components/emblems/emblems';
 import { TempleVideo } from '@/components/ui/temple-video';
 
@@ -19,7 +19,7 @@ export const GarudaSevai = () => {
     <section id="garuda-sevai" className="relative z-10 mx-auto w-full max-w-[1500px] px-3 pb-[var(--space-section)] md:px-6" aria-labelledby="garuda-title">
       <div className="silk relative grid items-center gap-6 overflow-hidden p-5 md:grid-cols-[minmax(0,300px)_minmax(0,1fr)] md:gap-10 md:p-8">
         <TempleVideo scene="garuda-sevai" />
-        <Garudazhwar title={t('garudaAlt')} className="relative mx-auto h-auto w-[min(72%,300px)] md:w-full" />
+        <GarudaVahanam alt={t('garudaAlt')} sizes="(max-width: 767px) 260px, 300px" className="mx-auto w-[min(70%,260px)] md:w-full" />
         <div className="relative min-w-0">
           <h2 id="garuda-title" className="text-gold-sheen font-display text-3xl font-bold md:text-4xl">
             {t('garudaSevaiTitle')}

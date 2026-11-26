@@ -2,8 +2,8 @@ import type { MouseEvent, ReactNode } from 'react';
 import { UI, useT } from '@/lib/i18n';
 import { gotoTodayMonth, scrollToId } from '@/lib/scroll';
 import { useCalendarStore } from '@/store/use-calendar-store';
-import { Chakra, Kuthuvilakku, Lotus, Shanku, Thiruman } from '@/components/emblems/emblems';
-import { Garudazhwar } from '@/components/art/garudazhwar';
+import { ChakraEmblem, Kuthuvilakku, Lotus, Shanku, Thiruman } from '@/components/emblems/emblems';
+import { GarudaVahanam } from '@/components/art/garuda-vahanam';
 import { TempleVideo } from '@/components/ui/temple-video';
 import { PetalShower } from './petal-shower';
 
@@ -86,11 +86,9 @@ export const TempleHero = ({ petals }: { petals: boolean }) => {
       <div className="relative mx-auto grid w-full max-w-[1400px] flex-1 items-center gap-8 px-4 pb-24 pt-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:px-8 lg:pb-12">
         <div className="text-center">
           <div className="flex items-end justify-center gap-4 sm:gap-8">
-            <Shanku data-hero="shanku" title="Shanku" className="h-16 w-auto drop-shadow-[0_0_14px_rgb(255_179_71/0.55)] sm:h-24" />
+            <Shanku data-hero="shanku" title="Shanku" className="h-20 w-auto drop-shadow-[0_0_14px_rgb(255_179_71/0.55)] sm:h-28" />
             <Thiruman data-hero="thiruman" grain title="Thiruman" className="h-24 w-auto drop-shadow-[0_0_18px_rgb(255_253_245/0.4)] sm:h-36" />
-            <span data-hero="chakra" className="block w-16 drop-shadow-[0_0_14px_rgb(255_179_71/0.7)] sm:w-24">
-              <Chakra spin="slow" title="Sudarshana Chakra" />
-            </span>
+            <ChakraEmblem data-hero="chakra" spin title="Sudarshana Chakra" className="h-20 w-auto drop-shadow-[0_0_14px_rgb(255_179_71/0.55)] sm:h-28" />
           </div>
           <h1 data-hero="title" className="shimmer-sweep mt-5 font-[family-name:var(--font-title)] text-[1.9rem] font-bold leading-tight sm:text-5xl xl:text-6xl">
             {t('appName')}
@@ -127,8 +125,8 @@ export const TempleHero = ({ petals }: { petals: boolean }) => {
             </LotusButton>
           </div>
         </div>
-        <div data-hero="garuda" className="mx-auto w-full">
-          <Garudazhwar title={t('garudaAlt')} className="mx-auto h-auto w-[min(88%,430px)] lg:w-[min(100%,470px)]" />
+        <div data-hero="garuda" className="mx-auto w-full will-change-transform">
+          <GarudaVahanam eager alt={t('garudaAlt')} className="mx-auto w-[min(78%,340px)] lg:w-[min(100%,440px)]" />
         </div>
       </div>
       <Kuthuvilakku data-hero="lamp-left" title="Kuthuvilakku" className="pointer-events-none absolute bottom-0 left-1 h-32 w-auto sm:left-4 sm:h-52" />

@@ -1,4 +1,5 @@
-import { BellIcon, Chakra, GarudazhwarIcon, GopuramCrest, Kuthuvilakku, Lotus, MoonPhase, Shanku, Thiruman, ThirumanMark, Thiruvadi } from '@/components/emblems/emblems';
+import { BellIcon, ChakraEmblem, GarudazhwarIcon, GopuramCrest, Kuthuvilakku, Lotus, MoonPhase, Shanku, Thiruman, ThirumanMark, Thiruvadi } from '@/components/emblems/emblems';
+import { GarudaVahanam } from './garuda-vahanam';
 import { Garudazhwar } from './garudazhwar';
 
 const Tile = ({ label, children }: { label: string; children: React.ReactNode }) => (
@@ -14,10 +15,16 @@ const AssetGallery = () => (
     <p className="mt-2 max-w-2xl text-sm text-muted">Every emblem on the site is an inline SVG drawn in code. Open this page with ?assets in the address.</p>
 
     <section className="mt-8 grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
-      <figure className="silk p-4">
-        <Garudazhwar title="Garudazhwar in Anjali Hastam" className="mx-auto h-auto w-full max-w-[520px]" />
-        <figcaption className="mt-2 text-center text-xs text-muted">Garudazhwar, Tanjore style</figcaption>
-      </figure>
+      <div className="grid gap-4 sm:grid-cols-2">
+        <figure className="silk p-4">
+          <GarudaVahanam eager alt="Sri Maha Vishnu on Garudazhwar" className="mx-auto w-full max-w-[300px]" />
+          <figcaption className="mt-2 text-center text-xs text-muted">Garuda Vahanam picture used on the site</figcaption>
+        </figure>
+        <figure className="silk p-4">
+          <Garudazhwar title="Garudazhwar in Anjali Hastam" className="mx-auto h-auto w-full max-w-[300px]" />
+          <figcaption className="mt-2 text-center text-xs text-muted">Garudazhwar painted in code (not used on the site)</figcaption>
+        </figure>
+      </div>
       <div className="grid grid-cols-2 gap-4 sm:grid-cols-3">
         <Tile label="Thiruman (U-shaped)">
           <Thiruman grain className="h-24" />
@@ -26,7 +33,7 @@ const AssetGallery = () => (
           <Shanku className="h-24" />
         </Tile>
         <Tile label="Sudarshana Chakra">
-          <Chakra spin="slow" style={{ width: 96 }} />
+          <ChakraEmblem spin className="h-24" />
         </Tile>
         <Tile label="Kuthuvilakku">
           <Kuthuvilakku className="h-32" />

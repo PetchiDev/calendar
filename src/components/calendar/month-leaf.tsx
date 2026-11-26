@@ -4,7 +4,7 @@ import { useT } from '@/lib/i18n';
 import { WEEKDAYS_EN, WEEKDAYS_TA } from '@/lib/tamil-date';
 import { useCalendarStore } from '@/store/use-calendar-store';
 import { ScrollStoryIcon } from '@/components/ui/icons';
-import { Chakra, GopuramCrest, Shanku } from '@/components/emblems/emblems';
+import { ChakraEmblem, GopuramCrest, Shanku } from '@/components/emblems/emblems';
 import type { CalendarPage } from '@/lib/types';
 import { DayCell } from './day-cell';
 
@@ -43,7 +43,7 @@ export const MonthLeaf = memo(({ page, index }: MonthLeafProps) => {
       <div className="leaf px-4 pb-5 xs:px-5 md:px-7 md:pb-7">
         <GopuramCrest className="gopuram-crest" />
         <header className="gopuram-bar mb-3">
-          <Shanku className="h-9 w-auto md:h-12" />
+          <Shanku className="h-11 w-auto md:h-14" />
           <div className="min-w-0 text-center">
             <h2 className="text-gold-sheen font-display text-[1.5rem] font-bold leading-tight md:text-[2.3rem]">{title}</h2>
             <p className="truncate text-[0.74rem] text-gold-light/90 md:text-sm">
@@ -52,7 +52,7 @@ export const MonthLeaf = memo(({ page, index }: MonthLeafProps) => {
             </p>
             {meta && !week ? <p className="mt-0.5 hidden truncate text-sm italic text-ink/80 sm:block">{lang === 'ta' ? meta.subtitle_ta : meta.subtitle_en}</p> : null}
           </div>
-          <Chakra className="w-9 md:w-12" />
+          <ChakraEmblem className="h-11 w-auto md:h-14" />
         </header>
         <div className="mb-3 flex items-center gap-3">
           <div className="kolam-strip flex-1" aria-hidden="true" />

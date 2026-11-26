@@ -40,32 +40,97 @@ export const ThirumanMark = ({ size = 16, pulse, title }: { size?: number; pulse
   </span>
 );
 
+const INK = '#4a1c08';
+
+const Tassel = ({ x }: { x: number }) => (
+  <g fill="none" stroke="#e3c15a" strokeWidth="2.200" strokeLinecap="round">
+    <ellipse cx={x} cy="58" rx="6.500" ry="10" strokeWidth="2.600" />
+    <ellipse cx={x} cy="70.500" rx="4.200" ry="2.600" fill="#d4af37" />
+    {[-6, -2, 2, 6].map((dx) => (
+      <g key={dx}>
+        <path d={`M${x + dx * 0.4} 73C${x + dx * 0.7} 84 ${x + dx} 92 ${x + dx * 1.15} 100`} />
+        <circle cx={x + dx * 1.2} cy="103" r="2.600" fill="#fff3c4" stroke="none" />
+      </g>
+    ))}
+  </g>
+);
+
+const EmblemFill = ({ id }: { id: string }) => (
+  <defs>
+    <linearGradient id={id} x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stopColor="#fffdf5" />
+      <stop offset="0.55" stopColor="#fbeecb" />
+      <stop offset="1" stopColor="#e9cd8a" />
+    </linearGradient>
+  </defs>
+);
+
 export const Shanku = ({ title, ...props }: EmblemProps) => {
   const id = useId();
+  const fill = `url(#${id})`;
   return (
-    <svg viewBox="0 0 100 120" {...a11y(title)} {...props}>
-      <defs>
-        <linearGradient id={id} x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor="#ffffff" />
-          <stop offset="0.6" stopColor="#fff4e0" />
-          <stop offset="1" stopColor="#e3cfa6" />
-        </linearGradient>
-      </defs>
-      <path d="M43 19C45 10 48 5 50 2C52 5 55 10 57 19Z" fill="#d4af37" stroke="#7a5a14" strokeWidth="1.200" />
-      <path
-        d="M50 16C70 18 86 38 82 62C79 80 66 94 55 104C52 110 46 110 44 103C30 92 16 76 20 52C23 32 34 17 50 16Z"
-        fill={`url(#${id})`}
-        stroke="#a8832a"
-        strokeWidth="1.800"
-      />
-      <g fill="none" stroke="#b79a5e" strokeWidth="1.600" strokeLinecap="round">
-        <path d="M33 33C44 25 60 26 70 35" />
-        <path d="M27 46C42 35 64 36 77 49" />
-        <path d="M24 60C34 52 46 50 56 52" />
+    <svg viewBox="0 0 120 132" {...a11y(title)} {...props}>
+      <EmblemFill id={id} />
+      <Tassel x={12} />
+      <Tassel x={108} />
+      <g fill={fill} stroke={INK} strokeWidth="2.600" strokeLinejoin="round" strokeLinecap="round">
+        <path d="M60 3C65 8.500 66 14 60 19C54 14 55 8.500 60 3Z" fill="#f3dc8f" />
+        <path d="M49 28C49 20.500 71 20.500 71 28Z" />
+        <rect x="45" y="27.500" width="30" height="6" rx="3" fill="#f3dc8f" />
+        <path d="M24 56C24 39 42 33.500 60 33.500C78 33.500 96 39 96 56Z" />
+        <path d="M24 64C24 85 37 105 51 124.500C53 128 56 128 58 124C74 105 96 89 96 64Z" />
+        <rect x="18" y="54" width="84" height="10" rx="4" fill="#f3dc8f" />
+        <rect x="18" y="55" width="7" height="8" rx="2" fill="#d4af37" strokeWidth="1.800" />
+        <rect x="95" y="55" width="7" height="8" rx="2" fill="#d4af37" strokeWidth="1.800" />
       </g>
-      <path d="M57 52C70 56 72 76 58 90C52 80 51 62 57 52Z" fill="#f2c9a0" stroke="#a8832a" strokeWidth="1.400" />
-      <path d="M47 107L50 118L53 107Z" fill="#d4af37" stroke="#7a5a14" strokeWidth="1" />
-      <path d="M36 21C44 25 56 25 64 21" fill="none" stroke="#d4af37" strokeWidth="2.400" strokeLinecap="round" />
+      <g fill="none" stroke={INK} strokeLinecap="round">
+        <path d="M80 74C72 65 55 67 51 79C48 89 57 97 65 93C72 90 72 80 65 78C60 77 57.500 81.500 60 85" strokeWidth="5" />
+        <path d="M39 99C45 102 52 102 58 99" strokeWidth="2.200" />
+        <path d="M43.500 107.500C48.500 110 53 110 57.500 107" strokeWidth="2.200" />
+        <path d="M48 115.500C51 117.500 54 117 56.500 115" strokeWidth="2.200" />
+        <path d="M34 44C42 39.500 52 38 60 38" strokeWidth="1.600" opacity="0.55" />
+      </g>
+    </svg>
+  );
+};
+
+interface ChakraEmblemProps extends EmblemProps {
+  spin?: boolean;
+}
+
+export const ChakraEmblem = ({ title, spin, ...props }: ChakraEmblemProps) => {
+  const id = useId();
+  const fill = `url(#${id})`;
+  const crown = [-52, -27, 0, 27, 52];
+  return (
+    <svg viewBox="0 0 120 132" {...a11y(title)} {...props}>
+      <EmblemFill id={id} />
+      <Tassel x={12} />
+      <Tassel x={108} />
+      <g fill={fill} stroke={INK} strokeWidth="2.600" strokeLinejoin="round" strokeLinecap="round">
+        {crown.map((angle) => (
+          <path key={angle} transform={`rotate(${angle} 60 25)`} d={`M60 ${angle === 0 ? 2 : 6}C65.500 10 65.500 18 60 24C54.500 18 54.500 10 60 ${angle === 0 ? 2 : 6}Z`} fill="#f3dc8f" />
+        ))}
+        <rect x="50" y="22" width="20" height="5.500" rx="2.500" />
+        <rect x="46" y="27" width="28" height="6" rx="3" fill="#f3dc8f" />
+        <rect x="18" y="62" width="8" height="8" rx="2" fill="#d4af37" strokeWidth="1.800" />
+        <rect x="94" y="62" width="8" height="8" rx="2" fill="#d4af37" strokeWidth="1.800" />
+        <rect x="54" y="100" width="12" height="5.500" rx="2" fill="#f3dc8f" />
+        <ellipse cx="60" cy="116.500" rx="6.500" ry="9.500" />
+        <circle cx="60" cy="66" r="34.500" />
+        <circle cx="60" cy="66" r="27" fill="#3b0a0a" strokeWidth="2.200" />
+      </g>
+      <g className={spin ? 'emblem-wheel' : undefined}>
+        {Array.from({ length: 20 }, (_, i) => {
+          const a = (i * Math.PI) / 10;
+          return <circle key={i} cx={(60 + Math.cos(a) * 23.500).toFixed(2)} cy={(66 + Math.sin(a) * 23.500).toFixed(2)} r="1.700" fill="#f3dc8f" />;
+        })}
+        <circle cx="60" cy="66" r="19" fill={fill} stroke={INK} strokeWidth="2.200" />
+        {Array.from({ length: 16 }, (_, i) => (
+          <path key={i} transform={`rotate(${i * 22.5} 60 66)`} d="M60 49.500C62.400 53 62.400 58 60 61.500C57.600 58 57.600 53 60 49.500Z" fill={INK} />
+        ))}
+        <circle cx="60" cy="66" r="4.600" fill="#f3dc8f" stroke={INK} strokeWidth="1.800" />
+      </g>
     </svg>
   );
 };
