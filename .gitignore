@@ -9,3 +9,4 @@ __pycache__
 tsconfig.tsbuildinfo
 backups
 public/media/videos/**/raw.mp4
+.vercel

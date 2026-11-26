@@ -33,7 +33,7 @@ Open `/?assets` to see every emblem and the Chakra badge at 40, 80 and 160 px on
 
 `/?date=2027-01-14` opens the calendar on that day.
 
-The site is a single-page app, so the web server must send `index.html` for every address. `public/.htaccess` does this on Apache and LiteSpeed hosts, and `public/_redirects` does it on Netlify-style hosts. Other hosts need the same rule set up by hand.
+The site is a single-page app, so the web server must send `index.html` for every address. `vercel.json` does this on Vercel, `public/.htaccess` on Apache and LiteSpeed hosts, and `public/_redirects` on Netlify-style hosts. Other hosts need the same rule set up by hand.
 
 ## Stack
 
