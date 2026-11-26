@@ -6,6 +6,7 @@ import { useCalendarStore } from '@/store/use-calendar-store';
 import { Segmented } from '@/components/ui/segmented';
 import { ReplayIcon } from '@/components/ui/icons';
 import { ThirumanMark } from '@/components/emblems/emblems';
+import { MantraToggle } from './mantra-toggle';
 import { NAV_ITEMS, useNavAction } from './nav';
 
 const GopuramTip = () => (
@@ -43,7 +44,7 @@ export const SiteHeader = ({ onReplay }: { onReplay: () => void }) => {
         <Link to="/" onClick={(e) => go(NAV_ITEMS[0], e)} className="flex min-w-0 items-center gap-2.5 text-left" aria-label={t('navHome')}>
           <ThirumanMark size={38} />
           <span className="min-w-0">
-            <span className="text-gold-sheen block truncate font-display text-[1.05rem] font-bold leading-tight md:text-2xl">{t('appName')}</span>
+            <span className="text-gold-sheen block truncate font-display text-[1.05rem] font-bold leading-tight max-[379px]:hidden md:text-2xl">{t('appName')}</span>
             <span className="hidden truncate text-xs text-muted sm:block">{t('brandSub')}</span>
           </span>
         </Link>
@@ -61,10 +62,13 @@ export const SiteHeader = ({ onReplay }: { onReplay: () => void }) => {
             </Link>
           ))}
         </nav>
-        <button type="button" onClick={onReplay} className="btn-chip ml-auto hidden px-2.5 sm:inline-flex xl:ml-0" title={t('replayIntro')} aria-label={t('replayIntro')}>
+        <div className="ml-auto xl:ml-0">
+          <MantraToggle />
+        </div>
+        <button type="button" onClick={onReplay} className="btn-chip hidden px-2.5 sm:inline-flex" title={t('replayIntro')} aria-label={t('replayIntro')}>
           <ReplayIcon />
         </button>
-        <div className="ml-auto sm:ml-0">
+        <div>
           <Segmented
             id="lang"
             label="Language / மொழி"

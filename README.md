@@ -84,6 +84,15 @@ The contact form sends through EmailJS straight from the browser. `emailjs` in `
 
 The donation card on the Contact page shows `public/images/donate/upi-qr.png` and the UPI ID from `donation` in `site-config.json`. To change them, replace the picture and edit that entry. On phones the card also shows a button that opens the visitor's UPI app.
 
+## Background mantra
+
+The speaker button at the top right plays `public/media/audio/om-namo-venkatesaya-namaha.mp3` in a loop at 30% volume. The volume is `MANTRA_VOLUME` in `src/lib/mantra-audio.ts`.
+
+- Browsers do not allow sound before the visitor's first tap or click, so the music starts on that first tap. Scrolling alone does not start it.
+- The button pauses and plays it. If a visitor turns it off, the site remembers that on their device.
+- It pauses when the tab is hidden, and it does not start by itself for visitors who have data saver on.
+- The recording was supplied by the site owner. Its source and licence are not recorded, so **confirm the rights before sharing the site widely**.
+
 ## Design rules
 
 - Garudazhwar is always the divine human form. No eagle or bird artwork anywhere.

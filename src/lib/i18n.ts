@@ -226,6 +226,8 @@ const en = {
   dnCopy: 'Copy UPI ID',
   dnOpenApp: 'Open in a UPI app',
   dnQrAlt: 'UPI QR code for offerings to this website',
+  mantraPlay: 'Play the mantra',
+  mantraPause: 'Pause the mantra',
 };
 
 export type UiKey = keyof typeof en;
@@ -454,6 +456,8 @@ const ta: Record<UiKey, string> = {
   dnCopy: 'UPI ஐடியை நகலெடு',
   dnOpenApp: 'UPI செயலியில் திற',
   dnQrAlt: 'இந்த இணையதளத்திற்கான காணிக்கைக்கு UPI QR குறியீடு',
+  mantraPlay: 'மந்திரத்தை ஒலிக்கச் செய்',
+  mantraPause: 'மந்திரத்தை நிறுத்து',
 };
 
 export const UI: Record<Lang, Record<UiKey, string>> = { en, ta };
