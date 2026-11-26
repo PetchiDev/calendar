@@ -1,0 +1,42 @@
+{
+  "srirangam": { "divya_desam_no": 1, "daily_pooja_timings": [], "timings_source": "" },
+  "kanchi": { "divya_desam_no": 43, "daily_pooja_timings": [], "timings_source": "" },
+  "tirumala": {
+    "divya_desam_no": 106,
+    "official_website": "https://www.tirumala.org",
+    "daily_pooja_timings": [
+      { "time": "2:30 AM", "activity": "Suprabhatam", "activity_ta": "சுப்ரபாதம்" },
+      { "time": "4:30 AM", "activity": "Abhishekam and Nijapada Darshanam", "activity_ta": "அபிஷேகம் மற்றும் நிஜபாத தரிசனம்" },
+      { "time": "7:00 AM", "activity": "Thomala Seva and Archana (Ekantam)", "activity_ta": "தோமாலை சேவை மற்றும் அர்ச்சனை (ஏகாந்தம்)" },
+      { "time": "9:00 AM", "activity": "Darshanam", "activity_ta": "தரிசனம்" },
+      { "time": "12:00 PM", "activity": "Kalyanotsavam, Brahmotsavam, Vasanthotsavam, Unjal Seva", "activity_ta": "கல்யாணோற்சவம், பிரம்மோற்சவம், வசந்தோற்சவம், ஊஞ்சல் சேவை" },
+      { "time": "6:00 PM", "activity": "Sahasra Deepalankara Seva", "activity_ta": "சஹஸ்ர தீபாலங்கார சேவை" },
+      { "time": "8:00 PM", "activity": "Night Kainkaryams (Ekantam)", "activity_ta": "இரவு கைங்கர்யங்கள் (ஏகாந்தம்)" },
+      { "time": "9:00 PM", "activity": "Darshanam", "activity_ta": "தரிசனம்" },
+      { "time": "12:45 AM", "activity": "Ekanta Seva", "activity_ta": "ஏகாந்த சேவை" }
+    ],
+    "timings_source": "https://www.tirumala.org"
+  },
+  "sholingur": { "divya_desam_no": 64 },
+  "srivilliputhur": { "divya_desam_no": 88, "daily_pooja_timings": [], "timings_source": "" },
+  "thiruvallur": { "divya_desam_no": 59 },
+  "thirukkannapuram": { "divya_desam_no": 17 },
+  "uraiyur": { "divya_desam_no": 2 },
+  "azhagar-kovil": { "divya_desam_no": 91 },
+  "azhwar-thirunagari": { "divya_desam_no": 87 },
+  "kumbakonam": { "divya_desam_no": 12 },
+  "thiruvallikeni": { "divya_desam_no": 60, "daily_pooja_timings": [], "timings_source": "" },
+  "thiruvahindrapuram": { "divya_desam_no": 41 },
+  "thoopul": { "divya_desam_no": 45 },
+  "thirukkovalur": { "divya_desam_no": 42 },
+  "thirukkurungudi": { "divya_desam_no": 78 },
+  "nachiyar-koil": { "divya_desam_no": 14 },
+  "thiruvekka": { "divya_desam_no": 51 },
+  "thirukkoshtiyur": { "divya_desam_no": 93 },
+  "mamallapuram": { "divya_desam_no": 63 },
+  "tiruchanoor": { "divya_desam_no": null },
+  "ahobilam": { "divya_desam_no": 105 },
+  "thirunangur": { "divya_desam_no": null },
+  "thirumohur": { "divya_desam_no": 92 },
+  "sriperumbudur": { "divya_desam_no": null }
+}

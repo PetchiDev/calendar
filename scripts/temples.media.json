@@ -1,0 +1,2266 @@
+{
+ "srirangam": {
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam",
+  "lat": 10.8625,
+  "lng": 78.6897,
+  "gallery": [
+   {
+    "url": "/images/temples/srirangam/g1-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/srirangam/g1-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/srirangam/g1-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/srirangam/g1-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAABQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JQBOmUABqXTc5gXcBXxMK+XJIAP7n+pP72HkgELgy1Hl6BZehqJl44LA9uDOCoFr8ijjaq7/sTKxnMio2Wue3gTt1uqUWXs7ZQRC5yLTmXrfK4n6AAA==",
+    "credit": "RUPESH MAURYA · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ranganathaswamy_temple_tiruchirappalli.jpg",
+    "title": "File:Ranganathaswamy temple tiruchirappalli.jpg"
+   },
+   {
+    "url": "/images/temples/srirangam/g2-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/srirangam/g2-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/srirangam/g2-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/srirangam/g2-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 853,
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQBACdASoUAA0APu1iqU2ppaOiMAgBMB2JZQCAAAitjAcVAnHsiz/5EAD+3zr9Up+qqq225WeInQE5w+bRsaSg4z9Ess5GWk1GbGnkAZKgKLVNZ9BLAAAA",
+    "credit": "IM3847 · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Sri_Rangam_temple_near_Tiruchirapalli_1.jpg",
+    "title": "File:Aerial view of Sri Rangam temple near Tiruchirapalli 1.jpg"
+   },
+   {
+    "url": "/images/temples/srirangam/g3-800.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/srirangam/g3-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/srirangam/g3-800.webp"
+     }
+    ],
+    "width": 1080,
+    "height": 2278,
+    "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACQAwCdASoJABQAPu1iqU2ppaOiMAgBMB2JZQC7ACPQSe71PaTAAP6zXEgFOAJqnXk3/G9ha+OzCa73q8h9GJnfRz3AAA==",
+    "credit": "FallenSnow111 · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:East_Gate_of_Srirangam_temple_(Also_known_as_Velai_Gate).jpg",
+    "title": "File:East Gate of Srirangam temple (Also known as Velai Gate).jpg"
+   },
+   {
+    "url": "/images/temples/srirangam/g4-400.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/srirangam/g4-400.webp"
+     }
+    ],
+    "width": 771,
+    "height": 1179,
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoNABQAPu1iqU2ppaOiMAgBMB2JYwCdAA8UuKyMYwze4AAA/miGfRaCBOX5x6gvlFG2isC+iy5elzxFD4MHvl/+MnQm+kskIgPJs1/UnCsKAHOskxotAAAA",
+    "credit": "Jean-Pierre Dalbéra from Paris, France · CC BY 2.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Le_temple_de_Srirangam_(Tiruchirapalli,_Inde)_(13887774522).jpg",
+    "title": "File:Le temple de Srirangam (Tiruchirapalli, Inde) (13887774522).jpg"
+   }
+  ],
+  "deity_image": {
+   "url": "/images/temples/srirangam/deity-700.webp",
+   "srcset": [
+    {
+     "w": 400,
+     "url": "/images/temples/srirangam/deity-400.webp"
+    },
+    {
+     "w": 700,
+     "url": "/images/temples/srirangam/deity-700.webp"
+    }
+   ],
+   "width": 700,
+   "height": 429,
+   "blur": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAACQBACdASoUAAwAPu1iqU2ppaOiMAgBMB2JbACdMoMYAEtkstRQUcni+95WfAAA/uwwjGvSX8xFxRZ6iN8Z9KzTWxQhh7lHrciJoqoSHvJg0h0sdl0H83fUVhvogD0JYmE38gR8Feujt9S3atqEYckcYNXQm7Gf7f51pDbsUNRE52QAAAA=",
+   "credit": "Sri Vaishnava Calendar 2026–28 (supplied PDF); artist not stated",
+   "source_url": ""
+  }
+ },
+ "kanchi": {
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Varadharaja_Perumal_Temple,_Kanchipuram",
+  "lat": 12.819,
+  "lng": 79.7252,
+  "gallery": [
+   {
+    "url": "/images/temples/kanchi/g1-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/kanchi/g1-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/kanchi/g1-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/kanchi/g1-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAQBACdASoUAA8APu1iqU2ppaQiMAgBMB2JZQDKAB4hCfaRpDfCxsgEoAD+r5tO512fSGKEFqk0kDWggJbjFjsr3py6cmx+c6KYnQ0k1hjmVHbT6OLW56WJLI7IRozIi41zKfV1z2qzPzKZSxE5ExHldmVJnwAA",
+    "credit": "IM3847 · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Varadharaja_Perumal_Temple_8.jpg",
+    "title": "File:Varadharaja Perumal Temple 8.jpg"
+   },
+   {
+    "url": "/images/temples/kanchi/g2-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/kanchi/g2-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/kanchi/g2-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/kanchi/g2-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 890,
+    "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABQBACdASoUAA4APu1iqU2ppaOiMAgBMB2JagCdMoGvqgKfhFMhjRRlw6hAAPAcmgfaP1QatlIXVGwVKuPU7MqWztfzVLteapGSyPfbeUHV0f7RwcyE6DbE/dS+3j4oPhPwZspLWDhX3EnEjy9uOLcCMoFSczRsbR3U0/n4mduF9J42LUyK1IbG8hQqtrdyOCIAAA==",
+    "credit": "BalakrishnanVaradarajan · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Garuda_Sevai.jpg",
+    "title": "File:Garuda Sevai.jpg"
+   },
+   {
+    "url": "/images/temples/kanchi/g3-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/kanchi/g3-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/kanchi/g3-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/kanchi/g3-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 1707,
+    "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADQAwCdASoPABQAPu1iqU2ppaQiMAgBMB2JYwCAAAWeWqQJtVuMdwAA/kZnj+U2p3iMlSjAbPzAehslIoVmhKMvSJihPl/KjvrHNMAeRhrydNXScMGyBo70vRecLLXTMe1enFo+P4JD4PxK5ZyxMbly/lZ8Hb01T3856AvhsrkpQAAA",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Varadaraja_Perumal_Temple_Kanchipuram_(11).jpg",
+    "title": "File:Varadaraja Perumal Temple Kanchipuram (11).jpg"
+   },
+   {
+    "url": "/images/temples/kanchi/g4-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/kanchi/g4-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/kanchi/g4-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/kanchi/g4-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 1707,
+    "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADQAwCdASoPABQAPu1iqU2ppaOiMAgBMB2JZwC/OA0RYlN/xrjCDYAA63UHLu502LkShkoHjwkaZYfRyneklgLj24N0DEOjXUhzad8nXAIGoW5Mh7rNxflNprB9X4o7Z3k3YFKP2CkgISfmIAA=",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Varadaraja_Perumal_Temple_Kanchipuram_(14).jpg",
+    "title": "File:Varadaraja Perumal Temple Kanchipuram (14).jpg"
+   }
+  ],
+  "deity_image": {
+   "url": "/images/temples/kanchi/deity-512.webp",
+   "srcset": [
+    {
+     "w": 400,
+     "url": "/images/temples/kanchi/deity-400.webp"
+    },
+    {
+     "w": 512,
+     "url": "/images/temples/kanchi/deity-512.webp"
+    }
+   ],
+   "width": 512,
+   "height": 640,
+   "blur": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAACwAwCdASoQABQAPu1iqU2ppaOiMAgBMB2JYgCdABCMa3TxTFFNAAD+7FepnJEcXcaj5CEyb1dSxvwck6QWbmGB3k9MZoO1ta73K2Gq4LSTOC9pRgvsgwfRu77Ht9p+JNg9Yy1SKEIoqk0RcL+IPrif3vXIglKC92fzGXpxAdIgAA==",
+   "credit": "Sri Vaishnava Calendar 2026–28 (supplied PDF); artist not stated",
+   "source_url": ""
+  }
+ },
+ "tirumala": {
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Venkateswara_Temple,_Tirumala",
+  "lat": 13.6832,
+  "lng": 79.3472,
+  "gallery": [
+   {
+    "url": "/images/temples/tirumala/g1-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/tirumala/g1-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/tirumala/g1-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/tirumala/g1-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 853,
+    "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAACwAwCdASoUAA0APu1iqk2ppaQiMAgBMB2JZwAAWpzVfxQJPB9uAADN8S0aJZwKipff7t4gLRjRsCxxX2981iDzNr+oaRCE6CFrTCR63AciXmyFRC7e8i1tvRatBROHBcbZg2iM8nC83+K0MAA=",
+    "credit": "Nikhilb239 · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tirumala_090615.jpg",
+    "title": "File:Tirumala 090615.jpg"
+   },
+   {
+    "url": "/images/temples/tirumala/g2-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/tirumala/g2-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/tirumala/g2-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/tirumala/g2-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADwAwCdASoUAA8APu1iqU2ppaQiMAgBMB2JYwBTAAep7QfV921eubHwAP7GA7V2ZEpYOSLGM9c/MpcThFwuHlIXY1IpCABbC9DgGdcfkgBNJwQNJTRWxpbE8/5gn7TKIo2LGQdh7q6aUa8AAAA=",
+    "credit": "Adityamadhav83 · CC BY-SA 3.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_View_of_Tirumala_Venkateswara_Temple.JPG",
+    "title": "File:A View of Tirumala Venkateswara Temple.JPG"
+   },
+   {
+    "url": "/images/temples/tirumala/g3-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/tirumala/g3-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/tirumala/g3-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/tirumala/g3-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 1919,
+    "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAQBACdASoNABQAPu1iqU2ppaOiMAgBMB2JZQCdDiAAIPp2uYDbRROTKAD+VGdFODl47jIsNaLMx2HgdCoYLvilVcVcJgDQuS5gh//eUMWoxFIiNhKJhxylFtoAZtATb9gD3SDcbvQCpAQAAAA=",
+    "credit": "Phanidharvaranasi · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sri_vari_swarana_radham879.jpg",
+    "title": "File:Sri vari swarana radham879.jpg"
+   },
+   {
+    "url": "/images/temples/tirumala/g4-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/tirumala/g4-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/tirumala/g4-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/tirumala/g4-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 1707,
+    "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAwBACdASoPABQAPu1iqk2ppaQiMAgBMB2JYwCw7CHgAHIU/QPItHjm+sAA/urYNdH5zkOF/k38ejXMQysZn77IJQ90RrbcsJIiiLwyXY/TuckMlrIkDc/BmSRnIk3yKPtMUpTz9T2QarP6OUAAAA==",
+    "credit": "Brandvenkatr · CC BY-SA 3.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Thirumala_Hanuman.jpg",
+    "title": "File:Thirumala Hanuman.jpg"
+   }
+  ],
+  "deity_image": {
+   "url": "/images/temples/tirumala/deity-377.webp",
+   "srcset": [
+    {
+     "w": 377,
+     "url": "/images/temples/tirumala/deity-400.webp"
+    },
+    {
+     "w": 377,
+     "url": "/images/temples/tirumala/deity-377.webp"
+    }
+   ],
+   "width": 377,
+   "height": 530,
+   "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAwBACdASoOABQAPu1iqU2ppaOiMAgBMB2JaACdMoACa/K3MVMR819Bk4AA/sA8XBXRAI9j0ZZGeag+yUlatKzvPz7RBMXrJMYI5MujdQnQjXOc8m/+KBffz6W6kLDAbWwf6LgUqxjdkL+z1KNzwMNw2KIpXyDSNBv4qma5R1dtkAAA",
+   "credit": "Sri Vaishnava Calendar 2026–28 (supplied PDF); artist not stated",
+   "source_url": ""
+  }
+ },
+ "sholingur": {
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Thirukkadigai",
+  "lat": 13.0885,
+  "lng": 79.4184,
+  "gallery": [
+   {
+    "url": "/images/temples/sholingur/g1-800.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/sholingur/g1-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/sholingur/g1-800.webp"
+     }
+    ],
+    "width": 911,
+    "height": 1280,
+    "blur": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAQBACdASoOABQAPu1iqU2ppaOiMAgBMB2JYgCdACLablNpg6hIUq5mAAD+9DGNgo5H+AZR7zBgv4fUPpnANhx2Aemkf5Qty3QLH2i25wdOgyAcfB4RGalqHYKFW6NafY7iM3MYn++rS+F9Ta9Rfy36icql5EqEFnaCjVpjhCkIyQVQfUCiTAAA",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sholingar_(13).JPG",
+    "title": "File:Sholingar (13).JPG"
+   },
+   {
+    "url": "/images/temples/sholingur/g2-800.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/sholingur/g2-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/sholingur/g2-800.webp"
+     }
+    ],
+    "width": 900,
+    "height": 1600,
+    "blur": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAACQAwCdASoLABQAPu1iqU2ppaQiMAgBMB2JYgAASEAzyh+kJ/+AAP6B4mR+aMKz3IIfxXy1Br+brM79y6jLoxQW0pwfljcRfF+8fi8D2k7aw76d1Vab3+SDuiPHfHOpvFqYq/TYM9p3YNAiG9DZRjtg/f/SgJtKWAAAAA==",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sholingar_(16).JPG",
+    "title": "File:Sholingar (16).JPG"
+   },
+   {
+    "url": "/images/temples/sholingur/g3-800.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/sholingur/g3-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/sholingur/g3-800.webp"
+     }
+    ],
+    "width": 1096,
+    "height": 1600,
+    "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAACwAwCdASoOABQAPu1iqU2ppaOiMAgBMB2JQBdgBFP2yX10ADqwgAD+6o+p1Fuppc/tMWB/2X/Zd7A1sMD3YIENagA3l7tmEsfOwyDzqSO+AO7/VgK5eIZlb6qjuvs3N+AAAA==",
+    "credit": "VasuVR · CC BY-SA 3.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sholingur_Temple_midway_of_climb.jpg",
+    "title": "File:Sholingur Temple midway of climb.jpg"
+   }
+  ]
+ },
+ "srivilliputhur": {
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Srivilliputhur_Andal_Temple",
+  "lat": 9.5083,
+  "lng": 77.6304,
+  "gallery": [
+   {
+    "url": "/images/temples/srivilliputhur/g1-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/srivilliputhur/g1-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/srivilliputhur/g1-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/srivilliputhur/g1-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 2277,
+    "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAQBACdASoLABQAPu1iqU2ppaOiMAgBMB2JYwCdMoACrh116K+pXz7C0AD+XysQzI3VcNu9pGll6YcnmZbYAtLTHtNvXJWcZF53qkd+YmAIkb6FyZyA50L5GsF3rR5s4ZyTo49TJlHYAAAA",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Srivilliputhur_Andal_temple_(29).jpg",
+    "title": "File:Srivilliputhur Andal temple (29).jpg"
+   },
+   {
+    "url": "/images/temples/srivilliputhur/g2-800.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/srivilliputhur/g2-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/srivilliputhur/g2-800.webp"
+     }
+    ],
+    "width": 1024,
+    "height": 768,
+    "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADQAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JYwDCgB9fd4P1EFBWWzQA/tCYaptffBNcF66mNaA0RKF2srD+DEiTAvK/8eXzyyNV1FVw0MT5IhHJic31/FGuPuLb7NUvpz7YlKQyKdTnjIRMXYAAAA==",
+    "credit": "Wikimedia Commons contributor · CC BY 3.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Srivilliputhoor-Aandaal-Temple.jpg",
+    "title": "File:Srivilliputhoor-Aandaal-Temple.jpg"
+   },
+   {
+    "url": "/images/temples/srivilliputhur/g3-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/srivilliputhur/g3-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/srivilliputhur/g3-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/srivilliputhur/g3-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 720,
+    "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAABwAwCdASoUAAsAPu1iqU2ppaOiMAgBMB2JYwBUQoRrZRtRRAAA/liBj23X795r8RuIhznnV7uRkpXnX9hpj/PSCQL0fc2LrAYsUqpZ5BxPJu4EnLI8EqHR6mUTH06WTPsyj5hQasV2XrFdlH6vR1JioAA=",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Srivilliputhur_Andal_temple_(17).jpg",
+    "title": "File:Srivilliputhur Andal temple (17).jpg"
+   },
+   {
+    "url": "/images/temples/srivilliputhur/g4-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/srivilliputhur/g4-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/srivilliputhur/g4-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/srivilliputhur/g4-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 720,
+    "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAQBACdASoUAAsAPu1iqU2ppaQiMAgBMB2JQBOgBCcvoKL4I/B52xmXAAD+BaBQqKTsq4oJf0yXkzMuQYxhOKMtCPnU1gkdKuOmRngKfuevSQtfIO4G2ifrHFVYnL3aiNEYeMhiv32DiALBjOEH2JwVfoXuk0AA",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Srivilliputhur_Andal_temple_(20).jpg",
+    "title": "File:Srivilliputhur Andal temple (20).jpg"
+   }
+  ]
+ },
+ "thiruvallur": {
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Veeraraghava_Swamy_Temple",
+  "gallery": [
+   {
+    "url": "/images/temples/thiruvallur/g1-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thiruvallur/g1-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thiruvallur/g1-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thiruvallur/g1-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 1707,
+    "blur": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAQBACdASoPABQAPu1iqU2ppaQiMAgBMB2JYgCdIDZCm87O4XOFQD8FAAD93u7FgEy6IHPphuXs1yhADZ6xg8Iz/ZCZOJePzKR4uB5YZq4RxeefawMiezaW0XBNE2F7pdvSgXrHVladGt5JE0c1Nyz0YqR83TDrAD98G5o5kgAAAA==",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tiruvallur7.jpg",
+    "title": "File:Tiruvallur7.jpg"
+   },
+   {
+    "url": "/images/temples/thiruvallur/g2-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thiruvallur/g2-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thiruvallur/g2-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thiruvallur/g2-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAwCdASoUAA8APu1oqk6ppiQiMAgBMB2JZwDG9BuJW99ZgvLx+YAA/q+bJNdS9nUeCni+HUbc3HgMDT7vt7SFVXJU450qZWWyIz+eGOFX3or4rGzHaBbzlCwAAA==",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tiruvallur10.jpg",
+    "title": "File:Tiruvallur10.jpg"
+   },
+   {
+    "url": "/images/temples/thiruvallur/g3-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thiruvallur/g3-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thiruvallur/g3-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thiruvallur/g3-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JZQDA3CHw9uTHurECq51jckgA/uRXWw38YtXtGQI5yKu07DJTWQKFoewnPkh2VGzFv4r/msoAYoaPTs79YMpBiljydEIa3WkLwgymG/d48HQTEEvBE/njGVdjOND2OB3UCdxCFdA73jvmlNepkKSz+EFbmiAA",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tiruvallur3.jpg",
+    "title": "File:Tiruvallur3.jpg"
+   },
+   {
+    "url": "/images/temples/thiruvallur/g4-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thiruvallur/g4-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thiruvallur/g4-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thiruvallur/g4-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAAAwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JQBOmUABYKyYl4Meha6o7DKAA/s0dt1idlcX8WfSJ/As4Tt8vvIJqp3OK781bJYPzIHq/ZHNclKrttgncyPOGuY93p/40YM5QJo2KObR96gT0rTiBC+oS8MNhsv7+Dr5EP63y0GML0zY++zvXjBPIdEpCCPoyeAibc0rqnbK4AAAA",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tiruvallur5.jpg",
+    "title": "File:Tiruvallur5.jpg"
+   }
+  ]
+ },
+ "thirukkannapuram": {
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Neelamegha_Perumal_Temple",
+  "lat": 10.8684,
+  "lng": 79.7042,
+  "gallery": [
+   {
+    "url": "/images/temples/thirukkannapuram/g1-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thirukkannapuram/g1-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thirukkannapuram/g1-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thirukkannapuram/g1-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAACQAwCdASoUAA8APu1iqU2ppaQiMAgBMB2JZwAAW+K1MvxlZ56YAP7DkgwpgSn9elaa3wgX9qUnZdo38M4E7ufM+MY6s4LZjeod9gTOJLIgApUEzcjqW/3MwuET74CusAA=",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tirukannapuram10.JPG",
+    "title": "File:Tirukannapuram10.JPG"
+   },
+   {
+    "url": "/images/temples/thirukkannapuram/g2-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thirukkannapuram/g2-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thirukkannapuram/g2-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thirukkannapuram/g2-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JZQC7G1/APWQwiAoSez1CsKAA8MCaOcMGG0UaMiHwwOzYvqWDjnu2OCGsh3ehVluw5lru2RprvSh32VfTsB9x0xZvOG8G/8EFdO7L+WhiW+skI5hBvHgBIwShSHRiOkNwAA==",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tirukannapuram.JPG",
+    "title": "File:Tirukannapuram.JPG"
+   },
+   {
+    "url": "/images/temples/thirukkannapuram/g3-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thirukkannapuram/g3-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thirukkannapuram/g3-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thirukkannapuram/g3-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADQAwCdASoUAA8APu1iqU2ppaQiMAgBMB2JZQDE2CHb3FYGUCeesOAA/u/SL3Ky3uRiJf44+roor8+rnocMdt9GbG7bQzJdBHlcU1u1KVo8e1dPrScoEMnV8fkB6M/wbYKtyslo38rWuIx6IHB36MRdQwWw2cjs/4tF/drAAAA=",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tirukannapuram1.JPG",
+    "title": "File:Tirukannapuram1.JPG"
+   },
+   {
+    "url": "/images/temples/thirukkannapuram/g4-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thirukkannapuram/g4-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thirukkannapuram/g4-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thirukkannapuram/g4-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JYgC06dwAt+0B5CvdnbXcUAD2j0a/VyVihMPKm34fpB9yQu0Kf8qlWf7fgIkkI2bMLeF9h4NB4hq9tLV6rZdpjYMCULE8Y/FLSEmM/2Cb+gq2EAS6AEJ/WKzP772OXfo8dlsVmsNIAA==",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tirukannapuram2.JPG",
+    "title": "File:Tirukannapuram2.JPG"
+   }
+  ]
+ },
+ "uraiyur": {
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Azhagiya_Manavala_Perumal_Temple",
+  "lat": 10.8269,
+  "lng": 78.6734,
+  "gallery": [
+   {
+    "url": "/images/temples/uraiyur/g1-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/uraiyur/g1-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/uraiyur/g1-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/uraiyur/g1-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JQBWABDwi/CSttz/nRc93MkAA/u1O4dRUzHaqxLk/REb4M3Zf26F3MsaN8AHEGO40bpJzHH61Ucp6xqr9u69ZNp3pYlOyQl8QwfmyzVii3ANykT3KrSSliXMY8bKMeh+hYAAA",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nachiyar4.jpg",
+    "title": "File:Nachiyar4.jpg"
+   },
+   {
+    "url": "/images/temples/uraiyur/g2-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/uraiyur/g2-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/uraiyur/g2-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/uraiyur/g2-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADQAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JZwC7ABe/9QhtUhjRHmAA/tPMO5SzR2QSLbjWs4FITsWc7kPcZCYQyNuF4Zoa123VCsNiciGZDPseoc2udUG/aeS9G1kLcsi9z81KcWjctPiUKPTgJDUvPUAAAA==",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nachiyar1.jpg",
+    "title": "File:Nachiyar1.jpg"
+   },
+   {
+    "url": "/images/temples/uraiyur/g3-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/uraiyur/g3-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/uraiyur/g3-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/uraiyur/g3-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JZwDDNBI1r0Zd7Tz7yRv4PAD+LhWsw7scKllMGVpm1yZeiTtq+nmij2bAWAgIx26Pfr/NqMfq+wlwxHIwNip4VsL6tvrrdYBD8DnkzsLxj/mnUaD/oKs8/t1KTZkxwAA=",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nachiyar10.jpg",
+    "title": "File:Nachiyar10.jpg"
+   },
+   {
+    "url": "/images/temples/uraiyur/g4-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/uraiyur/g4-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/uraiyur/g4-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/uraiyur/g4-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JZwAAUvZ87VhIvPp8JJOAAP6azc9IX7wXZAUXrneBxM1v0Dobd7IV3jVVd2HMeFuIj4kYqWn45VdtuxI3sAg7zJTW4oYVsfQXDMzz8FQAAA==",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nachiyar5.jpg",
+    "title": "File:Nachiyar5.jpg"
+   }
+  ]
+ },
+ "azhagar-kovil": {
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Kallalagar_Temple",
+  "lat": 10.0741,
+  "lng": 78.2144,
+  "gallery": [
+   {
+    "url": "/images/temples/azhagar-kovil/g1-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/azhagar-kovil/g1-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/azhagar-kovil/g1-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/azhagar-kovil/g1-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JZQDE2CGsqrG4xwYOCMW+AAD+7+8/OogbfL09CyltR9BcIluubExOM1to3/K/BRJ5XREN0XqoAiMU+qpwuGuxslynjhzYOrqazzq91XeyXCIN3QKPI2Pa2hoarotQAAA=",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kallazhagar_(31).jpg",
+    "title": "File:Kallazhagar (31).jpg"
+   },
+   {
+    "url": "/images/temples/azhagar-kovil/g2-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/azhagar-kovil/g2-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/azhagar-kovil/g2-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/azhagar-kovil/g2-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 2854,
+    "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAQBACdASoJABQAPu1iqU2ppaQiMAgBMB2JQBOmUABfmqYVAEGOaEgsAAD+o3D5iYbWLx9Qu0L20FaYeo3nMwPJoNQykXhxgy2T5mu8miDlUiJzlT1o8Lzuq1XCtScba6sH3EL5joAAAA==",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kallazhagar_(13).jpg",
+    "title": "File:Kallazhagar (13).jpg"
+   },
+   {
+    "url": "/images/temples/azhagar-kovil/g3-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/azhagar-kovil/g3-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/azhagar-kovil/g3-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/azhagar-kovil/g3-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAABQBACdASoUAA8APu1iqU2ppaQiMAgBMB2JZQCsBagBGs88xg0upS0GxZZAAP7BCdu3LJ5vJMlW0jkk8oFXGGtVePnGuNcMwd3Dn/E3cPiG378EQPMe/t4lNktdabzDjHNJnpOb+omrw/DQiyIoTKFuxSAAAA==",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kallazhagar_(21).jpg",
+    "title": "File:Kallazhagar (21).jpg"
+   },
+   {
+    "url": "/images/temples/azhagar-kovil/g4-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/azhagar-kovil/g4-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/azhagar-kovil/g4-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/azhagar-kovil/g4-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JQBOmUABHO6xC+pxAebPRuAD5PImb3UIMMhljRipuZuOW0Na3+CCuhStZa8QsWl1pqUAEB63CbprNrTdz4puIzk77uI0jem4oOBoh+nvnK0iR4byAAA==",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kallazhagar_(23).jpg",
+    "title": "File:Kallazhagar (23).jpg"
+   }
+  ]
+ },
+ "azhwar-thirunagari": {
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Adinatha_Perumal_Temple",
+  "lat": 8.6071,
+  "lng": 77.9383,
+  "gallery": [
+   {
+    "url": "/images/temples/azhwar-thirunagari/g1-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/azhwar-thirunagari/g1-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/azhwar-thirunagari/g1-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/azhwar-thirunagari/g1-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 768,
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAwCdASoUAAwAPu1iqU2ppaOiMAgBMB2JYwCsABop63f7k1w7SwAA/oVtn5c8fb4u4qMds2P9kzCOwTReETDo3gTRr2344nqsTYHvFxPIcRdModQgZAAA",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Azhwar_Thirunagari3.jpg",
+    "title": "File:Azhwar Thirunagari3.jpg"
+   },
+   {
+    "url": "/images/temples/azhwar-thirunagari/g2-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/azhwar-thirunagari/g2-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/azhwar-thirunagari/g2-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/azhwar-thirunagari/g2-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 768,
+    "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAQBACdASoUAAwAPu1iqU2ppaOiMAgBMB2JZQC3uCHt9Jfc1Bn6gY2VAADfeCPkSME2by2VDEl3YP0dlpEKpdmJSvOMuAhVJs89HMVcJrMZzVvCb2Z8Osg3iEhtOl9t+jB6OIQ2QOoS6AAA",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Azhwar_Thirunagari6.jpg",
+    "title": "File:Azhwar Thirunagari6.jpg"
+   }
+  ]
+ },
+ "kumbakonam": {
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Sarangapani_Temple",
+  "gallery": [
+   {
+    "url": "/images/temples/kumbakonam/g1-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/kumbakonam/g1-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/kumbakonam/g1-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/kumbakonam/g1-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JYgCw7CMCMd5rhFPBzq5KZgAA/rMk1djtfYnhCdjfzxTTP+HGNHm1Ks38Z5chsu8/B7zlHipOl+4k7ZmK89fNVgLKxPRnhi5C1TOc7/T8ZFaDKVogAA==",
+    "credit": "Adam Jones Adam63 · CC BY-SA 3.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gopuras_in_Kumbakonam_-_India.JPG",
+    "title": "File:Gopuras in Kumbakonam - India.JPG"
+   },
+   {
+    "url": "/images/temples/kumbakonam/g2-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/kumbakonam/g2-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/kumbakonam/g2-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/kumbakonam/g2-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAAAQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JZQC7IHADAuEtkRhPCtz2AAD+WZzD+ndaN/kpqmYVfRKzvYTvgbdnKeTaaJK5An3UFhpiA6zwvkidf2cpCmqbPlKpu3x3//OIh5MK1nCD+susDuQvyWIKRkNHCrbKx25PTumHuei4g3UmwJl+K3jE17IgAA==",
+    "credit": "பா.ஜம்புலிங்கம் · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sarangapani1.jpg",
+    "title": "File:Sarangapani1.jpg"
+   },
+   {
+    "url": "/images/temples/kumbakonam/g3-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/kumbakonam/g3-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/kumbakonam/g3-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/kumbakonam/g3-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 1707,
+    "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAACQAwCdASoPABQAPu1iqU2ppaQiMAgBMB2JbACxGwABktM9phngAO1xs5mi8AwndfUqb3EEYveFc3By8bs/+DcKsrqfXIHxmTVQXhGo/H4w9S4+8gSrUuqbaT+3AW0AAAA=",
+    "credit": "பா.ஜம்புலிங்கம் · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sarangapani2.jpg",
+    "title": "File:Sarangapani2.jpg"
+   },
+   {
+    "url": "/images/temples/kumbakonam/g4-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/kumbakonam/g4-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/kumbakonam/g4-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/kumbakonam/g4-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JYwC7IIjCrZqat5+lXNWsw24A/rITBYF1R54Vi+XXhFUnCjv3B51O/AcGne7qIcYeqq3GiuJyN03V3gUxl557SHqbrbagbkjKpld0TkUuWaQwK7cudzySqArqHWUqIkemBpeJgAA=",
+    "credit": "பா.ஜம்புலிங்கம் · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sarangapani3.jpg",
+    "title": "File:Sarangapani3.jpg"
+   }
+  ]
+ },
+ "thiruvallikeni": {
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Parthasarathy_Temple,_Chennai",
+  "lat": 13.054,
+  "lng": 80.2768,
+  "gallery": [
+   {
+    "url": "/images/temples/thiruvallikeni/g1-800.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thiruvallikeni/g1-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thiruvallikeni/g1-800.webp"
+     }
+    ],
+    "width": 800,
+    "height": 640,
+    "blur": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADwAwCdASoUABAAPu1iqU2ppaQiMAgBMB2JQBOmUABe1y6wrtUESx8AAPceqnMot1wkohXUKLy0gq1lKgrQoz3OEcwx3GTjxRF67bzNkeduSoMaftuoNWlfaCNIsghGuxnmrAAMesLgDkwAlO200IxTgkKAAA==",
+    "credit": "Mohan Krishnan (talk) · CC BY-SA 3.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tiruvallikeni1.jpg",
+    "title": "File:Tiruvallikeni1.jpg"
+   },
+   {
+    "url": "/images/temples/thiruvallikeni/g2-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thiruvallikeni/g2-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thiruvallikeni/g2-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thiruvallikeni/g2-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADwAwCdASoUAA8APu1iqk2ppaQiMAgBMB2JYwDImCFK7jY4L/6jfYwAAP7vwVHvStMOyc4bpoH+4dGBPlZVoHmyIu4h2ItsHs/AjRwLv7MLJrXAr4VVMMw0Eln3Lie9BB4nmQii6Rolss4zyls9pysTIY0QGI0pUfF9wAAA",
+    "credit": "Destination8infinity · CC BY-SA 3.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Parthasarathy-Temple-Triplicane-Chennai-1.JPG",
+    "title": "File:Parthasarathy-Temple-Triplicane-Chennai-1.JPG"
+   },
+   {
+    "url": "/images/temples/thiruvallikeni/g3-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thiruvallikeni/g3-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thiruvallikeni/g3-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thiruvallikeni/g3-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JQBhQBDwgaEt+nxxx/sM23gD+6GdOSgvha1luIonHWiARiua/ynsfYAsO1l1zpcSXdYF14fILEXBa1j9bbtLFGr7d/vzNgNed2lGG6UvJrlTHDuZ4vL5AW8PrjhW4AAA=",
+    "credit": "Destination8infinity · CC BY-SA 3.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Parthasarathy-Temple-Triplicane-Chennai-2.JPG",
+    "title": "File:Parthasarathy-Temple-Triplicane-Chennai-2.JPG"
+   },
+   {
+    "url": "/images/temples/thiruvallikeni/g4-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thiruvallikeni/g4-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thiruvallikeni/g4-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thiruvallikeni/g4-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 1707,
+    "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAQBACdASoPABQAPu1iqU2ppaOiMAgBMB2JYwC+SBjx/DQR1/OI0q99IAD+5yVyzvNX37r/KJ4q6K1aJamA3t/BxXzMOj+CPCtryUPi7dZ8xondLJ2wCda+/mwUDNJbnP5AH1hKn3Rw7bIbTGze5FGMqSFvEQAA",
+    "credit": "Destination8infinity · CC BY-SA 3.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Parthasarathy-Temple-Triplicane-Chennai-3.JPG",
+    "title": "File:Parthasarathy-Temple-Triplicane-Chennai-3.JPG"
+   }
+  ]
+ },
+ "thiruvahindrapuram": {
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Devanathaswamy_temple,_Thiruvanthipuram",
+  "lat": 11.7448,
+  "lng": 79.709,
+  "gallery": [
+   {
+    "url": "/images/temples/thiruvahindrapuram/g1-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thiruvahindrapuram/g1-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thiruvahindrapuram/g1-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thiruvahindrapuram/g1-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 853,
+    "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADQAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JZAC06CKkegKtivvXZagA4gPDYMU+JRyFt2CsdQhIM34QJC5m6ZtM+dZiUmprmrA1V3I2BgUtFGu4fpIjzL1qNzksRwSNSralZE5NiJH7tLuAAAA=",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Devanathaswamytemple_(6).jpg",
+    "title": "File:Devanathaswamytemple (6).jpg"
+   },
+   {
+    "url": "/images/temples/thiruvahindrapuram/g2-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thiruvahindrapuram/g2-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thiruvahindrapuram/g2-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thiruvahindrapuram/g2-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 853,
+    "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JQBdgBDo6VZYJ4T6U3dKAAP7iVe9Q/pybERJCXroInJs67m7hSIhYMt0JmyBl+SjjetAOq3thIP7N+YBYSljQXiRCONvBcrcAAA==",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Devanathaswamytemple_(3).jpg",
+    "title": "File:Devanathaswamytemple (3).jpg"
+   },
+   {
+    "url": "/images/temples/thiruvahindrapuram/g3-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thiruvahindrapuram/g3-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thiruvahindrapuram/g3-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thiruvahindrapuram/g3-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 853,
+    "blur": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADQAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JagCw7BMiHZovwGWVU4AA/rfsO8QYXEbcXxIwgVKniYoE4ItKYnHGi+h6ppGzlsKlwQH2bkBSwDELoQIQgwxKWGaRAgmrhCNfvnAR0O3TSLrhPEuvr4HYiZiCCeWeUvw+1AAA",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Devanathaswamytemple_(5).jpg",
+    "title": "File:Devanathaswamytemple (5).jpg"
+   },
+   {
+    "url": "/images/temples/thiruvahindrapuram/g4-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thiruvahindrapuram/g4-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thiruvahindrapuram/g4-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thiruvahindrapuram/g4-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 853,
+    "blur": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADwAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JZgCdMoACTem3riYM3J4AAPuhV74eKDGiLJ79w3Z8XhupusawlZMw5q12hVCXa3NUMRWk8ENeT7y+wyKQa/xiRhu+z5HL3hguBDlic0T3ul/xTgAXJ4elPEHkSkfSxsfr6oAA",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Devanathaswamytemple_(7).jpg",
+    "title": "File:Devanathaswamytemple (7).jpg"
+   }
+  ]
+ },
+ "thoopul": {
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Tiruththanka",
+  "lat": 12.8244,
+  "lng": 79.7056,
+  "gallery": [
+   {
+    "url": "/images/temples/thoopul/g1-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thoopul/g1-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thoopul/g1-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thoopul/g1-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAACwAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JZQAAXGMbenp4v4Wy2AD+bJQfjjyPq4P9nPBsf2pQapK0uN5ja650SEoQpDTBQRL6mQjZQvpR8waCQuRjYKx/xLrJDTEDnpfXaCJ6qPHpJsaDnMIUcSEKT5DSYkV1szAGzqjlwdJfvMvAAAA=",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Thiruthanka_(1).jpg",
+    "title": "File:Thiruthanka (1).jpg"
+   },
+   {
+    "url": "/images/temples/thoopul/g2-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thoopul/g2-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thoopul/g2-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thoopul/g2-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAABQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JZwDImB6KKqqBlMQiSWVHhJAAAP5hT/I7ITtXq8hrLg74nGGp+KLUcwunaYLNFdWgonWa55KrYVAfeAA1DqxQbVL5UKI8EUUdWx7EYa2WXl84n03NtwAA",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Thiruthanka_(10).jpg",
+    "title": "File:Thiruthanka (10).jpg"
+   },
+   {
+    "url": "/images/temples/thoopul/g3-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thoopul/g3-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thoopul/g3-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thoopul/g3-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JQBWABHmiF/R4sDnKtgv74AD+iRYdPS2TIU7gqjMpr5elodSWTeVJQdzZ2lN2n7Oo8Y2fuR98/jSoutmyYIileZB9nWVz4crYOR5LgJw57D7uxshqKwGCvZsM9BkMAAA=",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Thiruthanka_(3).jpg",
+    "title": "File:Thiruthanka (3).jpg"
+   },
+   {
+    "url": "/images/temples/thoopul/g4-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thoopul/g4-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thoopul/g4-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thoopul/g4-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAwCdASoUAA8APu1kqU2ppaOiMAgBMB2JZwDG9CHXwuWUkxTCu5hEAP7qgr37N2NmEVaRABG525TaNg2/4s14A8hunHyT9QoBf9qJkfUu8DyFGv9/36HMyW6IGrDhDYAAAA==",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Thiruthanka_(5).jpg",
+    "title": "File:Thiruthanka (5).jpg"
+   }
+  ]
+ },
+ "thirukkovalur": {
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Tirukoilur",
+  "lat": 11.9675,
+  "lng": 79.2056,
+  "gallery": [
+   {
+    "url": "/images/temples/thirukkovalur/g1-800.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thirukkovalur/g1-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thirukkovalur/g1-800.webp"
+     }
+    ],
+    "width": 960,
+    "height": 1280,
+    "blur": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAwBACdASoPABQAPu1iqU2ppaOiMAgBMB2JZACdMoAC2/RFh2fzaW6zewAA+59tq+Wmdx6Ygxjhvz6nU4ZRv2AqnrLGBkY0Owt2nv5bbAaM/9r/UflqNwxiCFIvhIAvCpmfvv5dSRvHVDVvTdO9BfLAEBc3AEgluwMk4AAA",
+    "credit": "Venkatasubramaniyaiyer · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ulagalantha_perumal.j.jpg",
+    "title": "File:Ulagalantha perumal.j.jpg"
+   }
+  ]
+ },
+ "thirukkurungudi": {
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Vaishnava_Nambi_and_Thirukurungudivalli_Nachiar_temple",
+  "lat": 8.4358,
+  "lng": 77.5661,
+  "gallery": [
+   {
+    "url": "/images/temples/thirukkurungudi/g1-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thirukkurungudi/g1-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thirukkurungudi/g1-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thirukkurungudi/g1-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAABQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JbACdMoADPhOi6xLzohrlWRpAAPYLC/Ayp+uZPZLLpLxvErk2crlH4cT7GN+mPTUcKSJ44bFB9qunQTbfs515nm85ZrBJDpxRJhM123dpuk7FQ7KKo10vzZB/esMpkNq3sTqbQZo/zfeTbPet/kcM3kPVzLnRoAA=",
+    "credit": "Donkey.tail · CC BY-SA 3.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Thirukarungudi_temple.jpg",
+    "title": "File:Thirukarungudi temple.jpg"
+   },
+   {
+    "url": "/images/temples/thirukkurungudi/g2-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thirukkurungudi/g2-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thirukkurungudi/g2-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thirukkurungudi/g2-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAACwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JQBOmUGVs6SK7euQ+RuqEEDwKkRIAAP7f9xlgMu350tPgA8oGlfdxW5bhf7IXj50bGolFdrZ1B9pHQV9g3WYUlM4Eb/91cNHq493FLSwlhUjRVnoXSYIl7u39o5oHXVj8VGOoUcywmm0hwZ5GfUf61s1IScIMAAA=",
+    "credit": "Niranjan Ramamurthy · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Rajagopuram_of_Azhagiya_Nambi_Rayar_Temple,_Thirukurungudi.jpg",
+    "title": "File:Rajagopuram of Azhagiya Nambi Rayar Temple, Thirukurungudi.jpg"
+   },
+   {
+    "url": "/images/temples/thirukkurungudi/g3-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thirukkurungudi/g3-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thirukkurungudi/g3-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thirukkurungudi/g3-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 1707,
+    "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAQBACdASoPABQAPu1iqU2ppaOiMAgBMB2JZwC7ABulGTw2gA18SGRTAAD+0bB4KLoi6eb+eHgRjC6BkDUIsTh4vun3bG2A9CN+NBlwJdwy/S0vyvMwvoN30ZX3kOmqHx6UmS1ShHm4VvBc3t+HjAAA",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Thirukkurungudi4.jpg",
+    "title": "File:Thirukkurungudi4.jpg"
+   },
+   {
+    "url": "/images/temples/thirukkurungudi/g4-400.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thirukkurungudi/g4-400.webp"
+     }
+    ],
+    "width": 768,
+    "height": 576,
+    "blur": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JbACdMoR3JoABsuuET90CuAD+XWx84LHyZRZ3mFtaPZTJ7la9V6vAAOaHb8y6PrKf4fPGIoYqa9cuZ007Q4FzXmCpiPGseccKTLfstNdwh7et06Vs15wdS4h+Z4dTgzXbfLoCqnijAVnaRNlDQAAA",
+    "credit": "Sudharsan2020 · Public domain · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Thirukkurungudi_Temple.png",
+    "title": "File:Thirukkurungudi Temple.png"
+   }
+  ]
+ },
+ "nachiyar-koil": {
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Thirunarayur_Nambi_Temple",
+  "lat": 10.9157,
+  "lng": 79.4456,
+  "gallery": [
+   {
+    "url": "/images/temples/nachiyar-koil/g1-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/nachiyar-koil/g1-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/nachiyar-koil/g1-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/nachiyar-koil/g1-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 1707,
+    "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwAwCdASoPABQAPu1iqU2ppaOiMAgBMB2JYgCdLwABpmFSxUigNzAAAMp8LjkV4ypOTA2S/sHPqU60vwoGcUyBsbMpc/5mWecmoCofhhJZNtNAR5nloy04jyGzSH8hR6JyZOPIuAAAAA==",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nachiyar_Kovil_(13).jpg",
+    "title": "File:Nachiyar Kovil (13).jpg"
+   },
+   {
+    "url": "/images/temples/nachiyar-koil/g2-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/nachiyar-koil/g2-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/nachiyar-koil/g2-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/nachiyar-koil/g2-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADwAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JZwAAUpx/j08ACPH2jggAAP4F44iJix4OuDkMOKKdVWPE0Gv6/z74m3Cl4a64aeCK/Z+IEDnfrCROEhhW/4asgFkfksMDFfvsw1UDQHhDF8Z/mAYkc9uAAAA=",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nachiyar_Kovil2.JPG",
+    "title": "File:Nachiyar Kovil2.JPG"
+   },
+   {
+    "url": "/images/temples/nachiyar-koil/g3-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/nachiyar-koil/g3-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/nachiyar-koil/g3-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/nachiyar-koil/g3-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JYgC7IIjDF56FJhrNaZybxAAA/ndrcNto+P7VQOkSPnka4mekaIHwVXwcELWln4LFBpGky0TcF2y0NqwxAsoLfQFNSsjWiyVifcSXm+5gbtyXoNyiKFkcCeHT6FDheAAAAA==",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nachiyar_Kovil_(12).jpg",
+    "title": "File:Nachiyar Kovil (12).jpg"
+   },
+   {
+    "url": "/images/temples/nachiyar-koil/g4-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/nachiyar-koil/g4-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/nachiyar-koil/g4-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/nachiyar-koil/g4-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADQAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JZQAASopSQ4dPMCosKIAA/pwM7HIrA2EsdJSSPsQnMy7490NAVbbzQDrWnclncsqYmUpINtXm2VVuJ5uncxUQDjUa5kwSLSM0AA==",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nachiyar_Kovil_(7).jpg",
+    "title": "File:Nachiyar Kovil (7).jpg"
+   }
+  ]
+ },
+ "thiruvekka": {
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Yathothkari_Perumal_Temple",
+  "lat": 12.8242,
+  "lng": 79.7122,
+  "gallery": [
+   {
+    "url": "/images/temples/thiruvekka/g1-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thiruvekka/g1-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thiruvekka/g1-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thiruvekka/g1-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 1707,
+    "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAQBACdASoPABQAPu1iqU2ppaOiMAgBMB2JZQC/OBu03CiSA9yY8/j0AAD+8DjjumGzu/3K8KGE0ZYq4OiXhMcRbcKF00w7EFeGvMHXFE7rCJE+IlGx2+MO+ksvkzoMxVzSNYU6+Cwv8+ZZMXiKPvAA",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Yathothkari_(9).jpg",
+    "title": "File:Yathothkari (9).jpg"
+   },
+   {
+    "url": "/images/temples/thiruvekka/g2-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thiruvekka/g2-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thiruvekka/g2-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thiruvekka/g2-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADwAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JZwAAW+vccNCp6s4WGmYAAP5s/yocpG6ySfMFhsuM6tt6XIyJP5en4hYVMt75j1huZKVTnLlg7ezlqnrkEGGHOihvQ+yxm4I/Z+LJwDPHVCnelMI0AAAA",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Yathothkari_(4).jpg",
+    "title": "File:Yathothkari (4).jpg"
+   },
+   {
+    "url": "/images/temples/thiruvekka/g3-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thiruvekka/g3-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thiruvekka/g3-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thiruvekka/g3-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JYgCdMoACx8oZ7iNNQLUJKYAA/u/GvV42ipTM7thNYPQ5I7Yzszwm3/O/hLsGfNtdEigRuBp2CMXDp1TRRSkFlGsyd8bK/SwjKUHt6XKH/WiRWiB0xz3pLmZy+IZIT52czmjsiO1myT/Z8BAlJdXmmlbd+AglFQAAAA==",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Yathothkari_(5).jpg",
+    "title": "File:Yathothkari (5).jpg"
+   },
+   {
+    "url": "/images/temples/thiruvekka/g4-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thiruvekka/g4-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thiruvekka/g4-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thiruvekka/g4-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADQAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JZQC7ACFoLZItCsr3oGAA/uDXmFuI5PVVfs3zAwnDigaJ/BkaG0XHcLBETqCUOKoMxcCmXBlrcEzUWLE1zdV57OvO2pfixnVy4W+SXKLHCv6kxw37IGC7+1lFGoAA",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Yathothkari_(6).jpg",
+    "title": "File:Yathothkari (6).jpg"
+   }
+  ]
+ },
+ "thirukkoshtiyur": {
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Sowmya_Narayana_Perumal_temple",
+  "lat": 10.0608,
+  "lng": 78.56,
+  "gallery": [
+   {
+    "url": "/images/temples/thirukkoshtiyur/g1-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thirukkoshtiyur/g1-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thirukkoshtiyur/g1-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thirukkoshtiyur/g1-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 720,
+    "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADQAwCdASoUAAsAPu1iqU2ppaOiMAgBMB2JZQDCgBkjCH73u5x4ymAA/qprkI1GH50Ho7Hh6GmW0pjh+oDfxRSpYNKE8tTVdeNXSBxbXGzDwJZx2lKc5zYGlN2GRTgnVAAAAA==",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sowmyanarayana_Perumal_(7).jpg",
+    "title": "File:Sowmyanarayana Perumal (7).jpg"
+   },
+   {
+    "url": "/images/temples/thirukkoshtiyur/g2-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thirukkoshtiyur/g2-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thirukkoshtiyur/g2-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thirukkoshtiyur/g2-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 720,
+    "blur": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAABQBACdASoUAAsAPu1iqU2ppaOiMAgBMB2JQBOmUABwf7mdPAYsok5WSrSAAPv8iqXFJ5yCEFpVtIl0e63vaQLvFZcxFboEvF98uoI6qFJwD+OLLrQbG6oWF8VfEie84iwc5V6lmesfIBtIoQ/y8CQuT6Srz3AQ6HL+4AAA",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sowmyanarayana_Perumal_(3).jpg",
+    "title": "File:Sowmyanarayana Perumal (3).jpg"
+   },
+   {
+    "url": "/images/temples/thirukkoshtiyur/g3-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thirukkoshtiyur/g3-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thirukkoshtiyur/g3-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thirukkoshtiyur/g3-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 958,
+    "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAABwBACdASoUAA8APu1iqU2ppaQiMAgBMB2JZgCdMoMYJn/AcAlzpHFA7zqNAAD+xLbIF+1wtwXIqnyuf0+DYIelCaQYf5LXYVIHBx2toZn7Puy+gvDfNoH7VcYH6htzpygvFhRJOCr+M6Vopo63MAAA",
+    "credit": "Ssriram mt · CC BY-SA 3.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Thirukkottiyoor.jpg",
+    "title": "File:Thirukkottiyoor.jpg"
+   }
+  ]
+ },
+ "mamallapuram": {
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Thirukadalmallai",
+  "lat": 12.6167,
+  "lng": 80.1986,
+  "gallery": [
+   {
+    "url": "/images/temples/mamallapuram/g1-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/mamallapuram/g1-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/mamallapuram/g1-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/mamallapuram/g1-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADQAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JZQCw7CHXh1cQ6KX2ogQA/u+8IAsoLbNsRBSsEGnwV+x7rXefmhFMueccWSmHPxxuM/wI4HCNVN4Qe7c7KUycQdakPeTnZGJwBW5svM8enXXB44l4d8KYFVpL+4AA",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Thirukadalmallai_(3).jpg",
+    "title": "File:Thirukadalmallai (3).jpg"
+   },
+   {
+    "url": "/images/temples/mamallapuram/g2-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/mamallapuram/g2-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/mamallapuram/g2-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/mamallapuram/g2-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAACwAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JQBbZBH4VGS7RcMi2vAD2NPFxBTloVZr1OdtQkeNYMOWoBmofUwsMxQYTRYR/gg7HWPR2NBgsXZkE/GseJ82GEq2Ccw/S5bWL0e5I7xNiRO93JFhyzMStYI9YHRyJoyLobKZLZvtMvaW4HdpfIoDLc7DAAA==",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Thirukadalmallai_(10).jpg",
+    "title": "File:Thirukadalmallai (10).jpg"
+   },
+   {
+    "url": "/images/temples/mamallapuram/g3-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/mamallapuram/g3-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/mamallapuram/g3-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/mamallapuram/g3-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 801,
+    "blur": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAACwAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JZAC06CHiD1gP7me7YAD+rqS3q+7ZBtQAYWwLtkXaROBQ+cltFsQvw4V9MCMS0OC1sxMjA2aMFFj9iaY4vCS04mWSYO6URgStPNBIFr5SgvEwtIYQrki6HDLKlrc0agAAAA==",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Thirukadalmallai_(12).jpg",
+    "title": "File:Thirukadalmallai (12).jpg"
+   },
+   {
+    "url": "/images/temples/mamallapuram/g4-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/mamallapuram/g4-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/mamallapuram/g4-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/mamallapuram/g4-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 1707,
+    "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAACwAwCdASoPABQAPu1iqU2ppaOiMAgBMB2JZQCw7BWdgNytqn/RAADd7Yivq1m7A6VCX2JfZycWU51spt5lQv4FssP8AmN6VviQJsRYaBp/QYY4JrZN3HBfOh695B4iQAA=",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Thirukadalmallai_(13).jpg",
+    "title": "File:Thirukadalmallai (13).jpg"
+   }
+  ]
+ },
+ "tiruchanoor": {
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Padmavati_Temple",
+  "lat": 13.6078,
+  "lng": 79.4501,
+  "gallery": [
+   {
+    "url": "/images/temples/tiruchanoor/g1-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/tiruchanoor/g1-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/tiruchanoor/g1-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/tiruchanoor/g1-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 1707,
+    "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQBACdASoPABQAPu1mqk4ppaOiMAgBMB2JZQDImCHpdzMDO8CrSB9rIAD+79CHCLyFfZyjOIMv/dtRSs4n7cprFVHmnpwMJvYtEZhK6c+xyI/n669P83N7eVDRx0OXnxTAAA==",
+    "credit": "Vedamurthy.j · CC BY-SA 3.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Padmavathi_Ammavari_Temple.JPG",
+    "title": "File:Padmavathi Ammavari Temple.JPG"
+   },
+   {
+    "url": "/images/temples/tiruchanoor/g2-400.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/tiruchanoor/g2-400.webp"
+     }
+    ],
+    "width": 712,
+    "height": 939,
+    "blur": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAACQBACdASoPABQAPu1iqU2ppaOiMAgBMB2JbACdMoGvVbpAA7MidRh9OZA1kAAA/sAx2lswZyr+nLXH86n3xm/4iWyPVx+cl3LRME70VCRBnOpU0S+YZR4N9/gsz4fCiYwAlXcFFTZegHsKnd1wT9tKszxrkKPG2L7vuaHgimfJ1mmI9O+KoHtFnC7cxq8DdZiOSl4FfWvLe1w7j2aLTPy6dPvB0+0ZnGcXAAAA",
+    "credit": "Banksboomer · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Goddess_Padmavati.jpg",
+    "title": "File:Goddess Padmavati.jpg"
+   },
+   {
+    "url": "/images/temples/tiruchanoor/g3-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/tiruchanoor/g3-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/tiruchanoor/g3-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/tiruchanoor/g3-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JZQCdH8AC+QpnPbx0tzHjIQ4AAP5gKRnflP/+2VVDPzGML0iC94l6E60k+rM7SDBrezcnpJXZ5nA+YM1CVdTNXWAE7hCx3rsD/wAA",
+    "credit": "rajaraman sundaram · CC BY 3.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Temple_tank%5E_tiruchanoor,Andhra_pradesh_-_panoramio.jpg",
+    "title": "File:Temple tank^ tiruchanoor,Andhra pradesh - panoramio.jpg"
+   },
+   {
+    "url": "/images/temples/tiruchanoor/g4-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/tiruchanoor/g4-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/tiruchanoor/g4-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/tiruchanoor/g4-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 853,
+    "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAACQAwCdASoUAA0APu1iqU2ppaQiMAgBMB2JZwAAUpe8CJjBUtdAAP61/f9iB5xk04VoGu9iHwwsnv3JZkZjY9NNev4C4/3/qWCG4x8nt4KYETBGlm9ioUH8CQRtZoKF9AAAAA==",
+    "credit": "Malyadri · CC BY-SA 3.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tiruchanur_03.JPG",
+    "title": "File:Tiruchanur 03.JPG"
+   }
+  ]
+ },
+ "ahobilam": {
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Ahobilam",
+  "lat": 15.1333,
+  "lng": 78.7167,
+  "gallery": [
+   {
+    "url": "/images/temples/ahobilam/g1-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/ahobilam/g1-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/ahobilam/g1-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/ahobilam/g1-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAACwAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JZQCw7CHo6UDrYwCJgAD+6DfA7kXYfI/SMRZnfFZBTPNEgrqpAxXAsdv4aAqyvO/dofbLEoQCKv29wal3zYU+Hfqsh5Pzb2v44RkAAAA=",
+    "credit": "Gopal Venkatesan · CC BY 2.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Upper_Ahobilam_temple_Gopuram_02.jpg",
+    "title": "File:Upper Ahobilam temple Gopuram 02.jpg"
+   },
+   {
+    "url": "/images/temples/ahobilam/g2-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/ahobilam/g2-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/ahobilam/g2-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/ahobilam/g2-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 964,
+    "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADQAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JZwDE2CHeuz7tvjFfYDgA/o/0fc8jomoPjwx990Kz4myMxVIhM5kNw1KmQlgNiwQHJgq19C8oyr1XTWyj3kFEOXO9IsF8lUoAYcADUAA=",
+    "credit": "Veera Narayana · CC BY 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Prahlada_Varada_Lakshmi_Narasimha_Temple,_Ahobilam_in_February_2024_(3).jpg",
+    "title": "File:Prahlada Varada Lakshmi Narasimha Temple, Ahobilam in February 2024 (3).jpg"
+   }
+  ]
+ },
+ "thirunangur": {
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Nangur_Vishnu_Temples",
+  "gallery": [
+   {
+    "url": "/images/temples/thirunangur/g1-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thirunangur/g1-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thirunangur/g1-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thirunangur/g1-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 768,
+    "blur": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAwBACdASoUAAwAPu1iqU2ppaOiMAgBMB2JQBibBF2/8AtaGGkYAhaDT4AA+VslLbd+2FLphx6i91sm9unuVvO4tt0OBddt1lQx5W8mx2XNlvTVeUj5FPFu2fdMYgi4Z5P5viqkp642Gs5zvJY1tFRjddJcOxFWAAA=",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Arimeya_Vinnagaram_-_Kuamadukoothan5.jpg",
+    "title": "File:Arimeya Vinnagaram - Kuamadukoothan5.jpg"
+   },
+   {
+    "url": "/images/temples/thirunangur/g2-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thirunangur/g2-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thirunangur/g2-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thirunangur/g2-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 2133,
+    "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQBACdASoMABQAPu1iqU2ppaQiMAgBMB2JZQDE2Bwx+oK6OGFqsE1c4AD+6zU6AAujjq6XkDfF6iqeje1Y5msoIW8JK6qgJdIZxmB7AGBSZjprf0Fs6O86QenSH2t7enLrBlqkUAA=",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Narayana_Perumal2.jpg",
+    "title": "File:Narayana Perumal2.jpg"
+   },
+   {
+    "url": "/images/temples/thirunangur/g3-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thirunangur/g3-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thirunangur/g3-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thirunangur/g3-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 768,
+    "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAQBACdASoUAAwAPu1iqU2ppaOiMAgBMB2JYwCdACP/4fnJo023jovgwAD8NmwBw4+xxH/y74kcBopGVptwkFyyvThXmy5H1I3oPCtuHq0jSe/SUvY7dvC6aEEp8mkyrHxNGmSXXRaQAA==",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pallikonda_Perumal_-_Thiruthetriambalam3.jpg",
+    "title": "File:Pallikonda Perumal - Thiruthetriambalam3.jpg"
+   },
+   {
+    "url": "/images/temples/thirunangur/g4-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thirunangur/g4-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thirunangur/g4-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thirunangur/g4-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 768,
+    "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADwAwCdASoUAAwAPu1iqU2ppaOiMAgBMB2JZwC/OB3eS1+knZDUZVOCAP40MYvvBgS5Co40SZM00RQbEID6glhgtCfCo3TFATtfGGFSUGdSg+qaSXCMl2Ra/t3gZs30j5GjxqRjryueQOr7bV+zbZwMEAA=",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Thiruchsemponsey2.jpg",
+    "title": "File:Thiruchsemponsey2.jpg"
+   }
+  ]
+ },
+ "thirumohur": {
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Thirumohoor_Kalamegaperumal_temple",
+  "lat": 9.951,
+  "lng": 78.2071,
+  "gallery": [
+   {
+    "url": "/images/temples/thirumohur/g1-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thirumohur/g1-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thirumohur/g1-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thirumohur/g1-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 1707,
+    "blur": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADwAwCdASoPABQAPu1iqU2ppaOiMAgBMB2JaACdACFNmdEfQEYl/BvEAP6MQk2g1Detdiw88tSEFvfrKEaUMACTrcpqW5id6lVJQB4wITmW8bQlcy8P/Yi/GsQm5PjEHw9YqWxiQpq0E1C06p32MbaK+KfFmJfRrPMAAA==",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tirumohur(21).jpg",
+    "title": "File:Tirumohur(21).jpg"
+   },
+   {
+    "url": "/images/temples/thirumohur/g2-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thirumohur/g2-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thirumohur/g2-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thirumohur/g2-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAABwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JZgCdMoMjkn/AeQyRfu2JqLVhHAD+3qyEv2Jvsv/qd22TTpIlu0Jz9N4EA2sdKXfbcqMsPxmoakALGVbq4RDj8LJacoFxdEGOpRZn6F2SUPQ2Alst3otx8tYwJj52jsnvFyDj2zeEnDAA",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tirumohur_(1).jpg",
+    "title": "File:Tirumohur (1).jpg"
+   },
+   {
+    "url": "/images/temples/thirumohur/g3-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thirumohur/g3-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thirumohur/g3-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thirumohur/g3-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAADQAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JQBadAmfHvsv/OAa6PwAAzizQ4ekgL2vGacNwTjFzrqcOJein38YCWoejy5IbIc0QWTmHUJDwRBLDObrtp7Mg/yLq2ulPNn40P/rq4TQNKUanVii6Bqq0uf0lRy8BjYAbb9G+JeU1ZYK3LccAAA==",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tirumohur_(13).jpg",
+    "title": "File:Tirumohur (13).jpg"
+   },
+   {
+    "url": "/images/temples/thirumohur/g4-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/thirumohur/g4-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/thirumohur/g4-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/thirumohur/g4-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAABQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JQBOj+BTAAThSdDq5VE+75w4AAP6abxG5crZqI1uhaubzNHc90FSImVUy5EYoMGbDg2X8mC9KOm/eD0GiXK8hwJMy4Fbx9no6qNRQ9dyBOM9QjWG2UafMoKJATYhOEAAAAA==",
+    "credit": "Ssriram mt · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tirumohur_(16).jpg",
+    "title": "File:Tirumohur (16).jpg"
+   }
+  ]
+ },
+ "sriperumbudur": {
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Adikesava_Perumal_temple,_Sriperumpudur",
+  "lat": 12.9683,
+  "lng": 79.9486,
+  "gallery": [
+   {
+    "url": "/images/temples/sriperumbudur/g1-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/sriperumbudur/g1-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/sriperumbudur/g1-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/sriperumbudur/g1-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADQAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JQBdgBBuXM5Yw3+YgE4AA/t6GO0B1euQ9oA0lS45T2uQ05t2NezxAsDz13tA93p1OlclgYEl4pmjaDr3w1BEbQgLi4WK0qKEYHm+a0uV+I2htHZZRIGGHhZcAAA==",
+    "credit": "Destination8infinity · CC BY-SA 3.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sriperumbudur-Sri-Adikesava-Perumal-Temple-4.JPG",
+    "title": "File:Sriperumbudur-Sri-Adikesava-Perumal-Temple-4.JPG"
+   },
+   {
+    "url": "/images/temples/sriperumbudur/g2-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/sriperumbudur/g2-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/sriperumbudur/g2-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/sriperumbudur/g2-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 960,
+    "blur": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAABwBQCdASoUAA8APu1iqU2ppaOiMAgBMB2JbACdMoRwNsz/ECsA6lcWZgSj/dFIa9UeNuWAAP4Yz0UOcCmUgaD269Koh8geditZk9lYiaz5TJ/YFvtMRtU15KO4mche82ZM8k3AVRx2juK49MalJ7v1EG/48ItK+mYNb+bk2XmY690jLfs/9FCSRdqDS6VO/eM//ocbdT7pNjf1b0dgFrKaKCR1AAAA",
+    "credit": "Shivashanky · CC BY-SA 4.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ramanujar_Temple.jpg",
+    "title": "File:Ramanujar Temple.jpg"
+   },
+   {
+    "url": "/images/temples/sriperumbudur/g3-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/sriperumbudur/g3-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/sriperumbudur/g3-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/sriperumbudur/g3-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 1707,
+    "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADQAwCdASoPABQAPu1iqU2ppaOiMAgBMB2JZQAAVMEwxrOB94w8poAA/vHgu/Qv/a/N+qwCtuYmusxqQWDQ8+I5p/2si3I0C7IcaefKu8ENm9YhCjeIX6kAbh8s7uJFmK/GX9T6VOyauwecS2HOWV/mdE6KWdE6JH+5cC+VAAA=",
+    "credit": "Destination8infinity · CC BY-SA 3.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sriperumbudur-Sri-Adikesava-Perumal-Temple-1.JPG",
+    "title": "File:Sriperumbudur-Sri-Adikesava-Perumal-Temple-1.JPG"
+   },
+   {
+    "url": "/images/temples/sriperumbudur/g4-1200.webp",
+    "srcset": [
+     {
+      "w": 400,
+      "url": "/images/temples/sriperumbudur/g4-400.webp"
+     },
+     {
+      "w": 800,
+      "url": "/images/temples/sriperumbudur/g4-800.webp"
+     },
+     {
+      "w": 1200,
+      "url": "/images/temples/sriperumbudur/g4-1200.webp"
+     }
+    ],
+    "width": 1280,
+    "height": 1707,
+    "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAACQAwCdASoPABQAPu1iqU2ppaOiMAgBMB2JQBOgAvAuK5VkfWUQAP6M5g3s7TIyidkfrAF0uPje0HAgVo1MhSIdeZ1WuoQp/muyCApP2knRNDpuc6dUoEmHkSIDfJg0lddw31XIpdoAAA==",
+    "credit": "Destination8infinity · CC BY-SA 3.0 · Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sriperumbudur-Sri-Adikesava-Perumal-Temple-2.JPG",
+    "title": "File:Sriperumbudur-Sri-Adikesava-Perumal-Temple-2.JPG"
+   }
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "hero-sannidhi",
+    "placement": "Landing hero background",
+    "prompt": "Cinematic slow dolly shot through the inner corridor of an ancient South Indian Vishnu temple at dawn, granite pillars with carvings, rows of lit brass oil lamps, camphor smoke in warm golden light, flower petals on the stone floor, photorealistic, 4K, shallow depth of field, no people, no text",
+    "seconds": 8
+  },
+  {
+    "id": "gopuram-sunrise",
+    "placement": "Behind the Divya Desams section",
+    "prompt": "Wide establishing shot of a tall Dravidian temple gopuram at sunrise, saffron and gold sky, birds far in the distance, gentle cloud movement, photorealistic, cinematic colour grade, no text",
+    "seconds": 6
+  },
+  {
+    "id": "deepam-close",
+    "placement": "Calendar header and loader backdrop",
+    "prompt": "Extreme close-up of a brass kuthuvilakku oil lamp with five flames flickering gently, dark maroon background, jasmine flowers around the base, photorealistic macro, warm bokeh, no text",
+    "seconds": 5
+  },
+  {
+    "id": "garuda-sevai",
+    "placement": "Garuda Sevai section banner",
+    "prompt": "Night temple festival procession, decorated golden Garuda vahanam carried on shoulders, torches and oil lamps, flower garlands, nadaswaram atmosphere, photorealistic, cinematic, faces not in focus, no text",
+    "seconds": 8
+  },
+  {
+    "id": "margazhi-kolam",
+    "placement": "Margazhi season banner on the calendar",
+    "prompt": "Top-down time-lapse of a white rice-flour kolam being drawn at dawn in front of a traditional house entrance, marigold flowers placed in the center, soft morning light, photorealistic, no faces, no text",
+    "seconds": 6
+  }
+]

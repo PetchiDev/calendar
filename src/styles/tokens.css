@@ -1,0 +1,73 @@
+@theme {
+  --color-saffron: #e8751a;
+  --color-kumkum: #c8102e;
+  --color-gold: #d4af37;
+  --color-gold-deep: #a8832a;
+  --color-gold-light: #f3dc8f;
+  --color-thiruman: #fffdf5;
+  --color-tulasi: #2e7d32;
+  --color-maroon: #3b0a0a;
+  --color-sandal: #fff4e0;
+  --color-perumal: #1a237e;
+  --color-deepam: #ffb347;
+
+  --color-night: #260707;
+  --color-surface: #4a1210;
+  --color-surface-2: #5e1c15;
+  --color-vishnu: #1a237e;
+  --color-megha: #9a4a16;
+  --color-ink: #fffdf5;
+  --color-muted: #dcc3a4;
+  --color-bark: #45200e;
+  --color-bark-soft: #7a4a22;
+
+  --font-title: 'Cinzel Decorative', 'Noto Serif Tamil', serif;
+  --font-display: 'Cormorant Garamond', 'Noto Serif Tamil', serif;
+  --font-body: 'Lora', 'Noto Sans Tamil', Georgia, serif;
+  --font-tamil: 'Noto Serif Tamil', 'Noto Sans Tamil', serif;
+  --font-tamil-body: 'Noto Sans Tamil', 'Noto Serif Tamil', sans-serif;
+
+  --breakpoint-xs: 26rem;
+}
+
+:root {
+  --header-h: 60px;
+  --tile-h: 58px;
+  --tile-gap: 4px;
+  --space-section: clamp(2.5rem, 6vw, 5rem);
+  --radius-card: 14px;
+  --gold-line: rgb(212 175 55 / 0.4);
+  --brass: linear-gradient(90deg, #6b4d10 0%, #d4af37 22%, #f8e9a8 48%, #c79a2b 70%, #6b4d10 100%);
+  --gold-leaf: linear-gradient(100deg, #fbeeb4 0%, #d4af37 34%, #fff6cf 52%, #b88a22 74%, #f3dc8f 100%);
+  --lamp-glow: 0 0 28px rgb(255 179 71 / 0.55);
+}
+
+@media (min-width: 26rem) {
+  :root {
+    --tile-h: 64px;
+    --tile-gap: 5px;
+  }
+}
+
+@media (min-width: 768px) {
+  :root {
+    --tile-h: 104px;
+    --tile-gap: 8px;
+    --header-h: 68px;
+  }
+}
+
+@media (min-width: 1280px) {
+  :root {
+    --tile-h: 112px;
+    --tile-gap: 10px;
+  }
+}
+
+@media (orientation: landscape) and (max-height: 500px) {
+  :root {
+    --tile-h: 50px;
+    --tile-gap: 4px;
+    --header-h: 50px;
+  }
+}
