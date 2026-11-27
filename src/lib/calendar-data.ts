@@ -175,15 +175,6 @@ export const auspicious = (day: DayEntry, events: IndexEvent[]) => {
   return { major, garuda, govinda, mark: major ? ('major' as const) : regular ? ('regular' as const) : ('none' as const) };
 };
 
-export const nextMajor = (fromIso: string) => {
-  for (const day of dayList) {
-    if (day.d < fromIso) continue;
-    const event = day.e.find((e) => e[5] === 1);
-    if (event) return { day, event };
-  }
-  return null;
-};
-
 export const garudaSevaiDays = () => dayList.flatMap((day) => day.e.filter((e) => e[2] === 'Garuda Sevai').map((event) => ({ day, event })));
 
 export const upcomingEvents = (fromIso: string, f: Filters, limit: number) => {

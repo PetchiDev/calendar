@@ -53,8 +53,8 @@ export const TempleIntro = ({ onDone, onPetals }: TempleIntroProps) => {
       tl.set(root.current, { pointerEvents: 'none' }, 1.2);
       tl.set('.door-stage', { display: 'none' }, 2);
 
-      tl.fromTo(pick('[data-hero="thiruman"] [data-draw="u"]'), { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1, ease: 'power1.inOut' }, 0.9);
-      tl.fromTo(pick('[data-hero="thiruman"] [data-draw="line"]'), { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.5, ease: 'power1.out' }, 1.9);
+      tl.fromTo(pick('[data-hero="thiruman"] [data-draw="u"]'), { scaleY: 0, opacity: 0, transformOrigin: '50% 0%' }, { scaleY: 1, opacity: 1, duration: 1, ease: 'power1.inOut' }, 0.9);
+      tl.fromTo(pick('[data-hero="thiruman"] [data-draw="line"]'), { scaleY: 0, opacity: 0, transformOrigin: '50% 100%' }, { scaleY: 1, opacity: 1, duration: 0.5, ease: 'power1.out' }, 1.9);
       tl.fromTo(pick('[data-hero="thiruman"] [data-draw="base"]'), { opacity: 0 }, { opacity: 1, duration: 0.3 }, 1.9);
 
       tl.fromTo(pick('[data-hero="shanku"]'), { x: -90, opacity: 0 }, { x: 0, opacity: 1, duration: 1 }, 2);

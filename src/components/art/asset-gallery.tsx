@@ -26,7 +26,7 @@ const AssetGallery = () => (
         </figure>
       </div>
       <div className="grid grid-cols-2 gap-4 sm:grid-cols-3">
-        <Tile label="Thiruman (U-shaped)">
+        <Tile label="Thiruman">
           <Thiruman grain className="h-24" />
         </Tile>
         <Tile label="Shanku">

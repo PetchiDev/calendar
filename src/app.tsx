@@ -1,5 +1,6 @@
 import { lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import { BrowserRouter, Route, Routes, useLocation, useNavigate } from 'react-router-dom';
+import { startAnalytics } from '@/lib/analytics';
 import { dayMap } from '@/lib/calendar-data';
 import { readStore, reducedMotion, scrollToId, scrollToTop, writeStore } from '@/lib/scroll';
 import { useCalendarStore } from '@/store/use-calendar-store';
@@ -51,6 +52,7 @@ const Shell = () => {
     const raf = requestAnimationFrame(() => {
       setSceneReady(true);
       preloadWhenIdle();
+      startAnalytics();
     });
     return () => cancelAnimationFrame(raf);
   }, []);

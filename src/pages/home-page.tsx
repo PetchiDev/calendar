@@ -1,7 +1,8 @@
 import { Link } from 'react-router-dom';
 import { useT, type UiKey } from '@/lib/i18n';
 import { VaishnavaCalendar } from '@/components/calendar/vaishnava-calendar';
-import { FestivalRibbon, TodayDarshan } from '@/components/calendar/today-darshan';
+import { ImportantUpdates } from '@/components/calendar/important-updates';
+import { TodayDarshan } from '@/components/calendar/today-darshan';
 import { Lotus } from '@/components/emblems/emblems';
 import { GarudaSevai } from '@/components/landing/garuda-sevai';
 import { TempleHero } from '@/components/landing/temple-hero';
@@ -39,7 +40,7 @@ const ExploreLinks = () => {
 export const HomePage = ({ petals }: { petals: boolean }) => (
   <>
     <TempleHero petals={petals} />
-    <FestivalRibbon />
+    <ImportantUpdates />
     <TodayDarshan />
     <VaishnavaCalendar />
     <GarudaSevai />

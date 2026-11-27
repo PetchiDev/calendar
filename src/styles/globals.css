@@ -1008,6 +1008,35 @@
   filter: drop-shadow(0 16px 18px rgb(20 4 2 / 0.6));
 }
 
+.update-top {
+  background:
+    radial-gradient(120% 140% at 0% 0%, rgb(255 179 71 / 0.2), transparent 60%),
+    linear-gradient(160deg, rgb(94 28 21 / 0.95), rgb(54 11 11 / 0.95));
+  box-shadow:
+    inset 0 0 0 1px rgb(212 175 55 / 0.3),
+    0 0 18px -10px rgb(255 179 71 / 0.6);
+}
+
+.update-dot {
+  flex: none;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--color-deepam);
+  box-shadow: 0 0 0 0 rgb(255 179 71 / 0.7);
+  animation: update-pulse 2s ease-out infinite;
+}
+
+.info-pop[data-state='open'] {
+  animation: fade-in 0.18s ease both;
+}
+
+@keyframes update-pulse {
+  to {
+    box-shadow: 0 0 0 6px rgb(255 179 71 / 0);
+  }
+}
+
 .emblem-wheel {
   transform-box: fill-box;
   transform-origin: center;

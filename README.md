@@ -24,7 +24,7 @@ Open `/?assets` to see every emblem and the Chakra badge at 40, 80 and 160 px on
 
 | Address | Page |
 | --- | --- |
-| `/` | Home: hero, festival countdown, Today's Darshan, the calendar, Garuda Sevai days |
+| `/` | Home: hero, Important updates, Today's Darshan, the calendar, Garuda Sevai days |
 | `/festivals` | Every event in the calendar, with filters for date, type, temple and a search box |
 | `/divya-desams` | The 108 Divya Desams by region, with search |
 | `/alwars-acharyas` | The twelve Azhwars, six acharyas and every other thirunakshatram in the calendar |
@@ -52,7 +52,7 @@ Scrolling is the browser's own. There is no smooth-scroll library and no scroll-
 | `src/components/art/garuda-vahanam.tsx` | The picture of Sri Maha Vishnu on Garudazhwar used in the hero and the Garuda Sevai section. |
 | `src/components/emblems/emblems.tsx` | Thiruman, Shanku, Chakra, Kuthuvilakku, gopuram crest, lotus, Thiruvadi, moon phase, bell. All drawn in code. |
 | `src/lib/chakra.ts` | The round Sudarshana Chakra behind each date number, generated once (16 flames in a loop). |
-| `src/components/calendar/` | Month leaves, day cells, Today's Darshan card, festival countdown, filters, upcoming list, legend. |
+| `src/components/calendar/` | Month leaves, day cells, Today's Darshan card, Important updates card, filters, upcoming list, legend. |
 | `src/components/panel/` | Date and month detail panel, temple cards, images, actions. |
 | `src/components/scene/` | Floating diyas and gold dust. |
 | `src/components/ui/temple-video.tsx` | Background video slot. Shows nothing until a video is listed in the manifest. |
@@ -71,7 +71,37 @@ Scrolling is the browser's own. There is no smooth-scroll library and no scroll-
 | `src/data/alwars.ts` | The Azhwars and acharyas: birthplace, thirunakshatram, works, a short note in both languages. |
 | `src/data/slokas.ts` | The verses, their transliteration and meanings. |
 | `src/data/audio-manifest.json` | Audio for the verses. Add `"verse-id": "/media/audio/file.mp3"` under `tracks` and a player appears on that verse. It is empty now. |
+| `src/data/observances.ts` | Which days and periods the Important updates card treats as major or routine, and the note behind each (i) button. |
 | `src/data/site-config.json` | EmailJS settings for the contact form, the UPI ID and QR picture for donations, and an optional phone and address. |
+
+## Important updates card
+
+The slim strip above Today's Darshan on the home page keeps every item in one row on a wide screen and stacks them on a phone. It always shows something:
+
+1. A period that is going on now, such as Anadhyayana Kalam. If two periods overlap, both are shown.
+2. The next major event with its Tamil date and a countdown. When no period is going on, this takes the top place.
+3. Anything that falls today.
+4. The next event after that, of any kind. It never repeats the major event above it.
+
+The (i) button on each row opens a short note: what the day is, what to do and what to avoid.
+
+To change what counts as major, edit `src/data/observances.ts`:
+
+- `OBSERVANCE_RULES` is the list of major days and periods. Each rule names an event exactly as the calendar data spells it, so the date always comes from the calendar and is never typed by hand.
+- `ROUTINE_RULES` is the list of routine days (Ekadasi, Amavasai, Pournami).
+- To move an event between the two, change its `priority` to `'major'` or `'routine'`.
+- `info` holds the note for the (i) button. A rule without `info` shows the calendar's own description of that event.
+- `FOOTNOTE` is the line shown at the bottom of every note.
+
+These days are not in the source calendar, so the card cannot show them yet: Thai Poosam, Maha Shivaratri, Vinayagar Chathurthi, Skanda Sashti, Pradosham and Sankatahara Chathurthi. Add them to the calendar data first, then add a rule.
+
+The notes are general guidance written for this site and need a review by someone who knows the tradition.
+
+The date logic lives in `src/lib/observances.ts` and has unit tests:
+
+```bash
+npm test
+```
 
 ## Contact form and donations
 
@@ -82,7 +112,20 @@ The contact form sends through EmailJS straight from the browser. `emailjs` in `
 - The address the messages go to is set in the EmailJS template, not in this project.
 - The form allows one message every 30 seconds per browser and has a hidden field that stops simple spam robots. If your EmailJS plan offers it, also restrict sending to the site's own domain in the EmailJS security settings.
 
-The donation card on the Contact page shows `public/images/donate/upi-qr.png` and the UPI ID from `donation` in `site-config.json`. To change them, replace the picture and edit that entry. On phones the card also shows a button that opens the visitor's UPI app.
+The donation card on the Contact page shows `public/images/donate/upi-qr.png` and the UPI ID from `donation` in `site-config.json`. To change them, replace the picture and edit that entry. On phones the card shows three steps: copy the UPI ID, open a UPI app, paste and pay. On an iPhone it also shows one button per app from `donation.iosApps`; each copies the ID and opens that app.
+
+There is no one-tap "pay now" link, on purpose. The UPI ID here is a personal one, and UPI apps refuse payment links to a personal ID, so the old "Open in a UPI app" button always ended in "payment failed". On an iPhone that link also opened WhatsApp without asking, because an iPhone has no UPI app chooser. A saved picture of the QR may also be limited to ₹2,000. A merchant UPI ID (Google Pay for Business, PhonePe Business and similar) has none of these limits; with one, a pay link per app can be added back.
+
+## Google Analytics
+
+Visits are counted with Google Analytics 4, in the property "Vaikuntha Calendar" (web stream "Vaikuntha Calendar website"). The site loads the Google tag whose ID is in `analytics.googleTagId` in `src/data/site-config.json`. That ID comes from the stream's "Set up a Google tag" panel in Analytics. With no ID, nothing is loaded.
+
+- It runs only on the built site, never on `npm run dev`.
+- Page changes are counted by Analytics itself. Keep "Page changes based on browser history events" switched on under Enhanced measurement in the web stream settings.
+- Advertising cookies and ads personalisation are switched off everywhere.
+- For visitors in the EU, EEA, UK and Switzerland the analytics cookie is switched off too, because those countries require consent first and the site has no consent banner. Those visits do not appear in the reports.
+- Visitors whose browser sends Do Not Track or Global Privacy Control are not counted.
+- The footer tells visitors that Google Analytics is in use.
 
 ## Background mantra
 
@@ -96,7 +139,7 @@ The speaker button at the top right plays `public/media/audio/om-namo-venkatesay
 ## Design rules
 
 - Garudazhwar is always the divine human form. No eagle or bird artwork anywhere.
-- The Thiruman is the U-shaped Vadakalai form with the red centre line.
+- The Thiruman follows the picture the site owner supplied on 27 Nov 2026: a white plaque with a red flame-shaped line and a white dot below. It is drawn in code in `Thiruman` in `src/components/emblems/emblems.tsx`.
 - No Shaivite symbols.
 - Do not copy any film's character design, costume, poster or actor likeness.
 
@@ -200,6 +243,9 @@ All in headless Edge on Windows, in English and Tamil:
 - Every page at 21 screen sizes from 320 by 568 to 2560 by 1440, including three phone landscape sizes: no sideways scroll, nothing outside the screen, no cut-off text, no tap target under 24 px, header fits.
 - Layout shift on load and while scrolling: 0.00 on every page at desktop and phone size.
 - The calendar: no blank month while scrolling, and the Chakra badge is a true circle at every cell size.
+- The Important updates strip in 32 combinations of eight dates and seven screen sizes: every item and every (i) note stays inside the screen, and focus returns to the button when a note is closed.
+- The donation card as an Android phone, an iPhone, a tablet and a desktop: no `upi://` link left, the copy button fills the clipboard, and the iPhone app buttons copy the ID. Not tried on a real phone.
+- `npm test`: 11 unit tests for the date logic behind the Important updates card.
 
 Not checked: real phones, Safari, Firefox, screen readers.
 

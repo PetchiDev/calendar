@@ -24,10 +24,13 @@ const STATE_TEXT: Record<Exclude<SendState, 'idle' | 'sending'>, UiKey> = { sent
 const mail = siteConfig.emailjs;
 const mailReady = Boolean(mail.serviceId && mail.templateId && mail.publicKey);
 const donation = siteConfig.donation;
+const PHONE_STEPS: UiKey[] = ['dnStep1', 'dnStep2', 'dnStep3'];
+const isIos = () => /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 
 const Donation = () => {
   const t = useT();
   const [copied, setCopied] = useState(false);
+  const [ios] = useState(isIos);
 
   const copy = async () => {
     try {
@@ -60,9 +63,25 @@ const Donation = () => {
           <button type="button" onClick={copy} className="btn-chip text-gold-light" aria-live="polite">
             {copied ? t('slCopied') : t('dnCopy')}
           </button>
-          <a href={donation.upiLink} className="btn-lotus md:hidden">
-            {t('dnOpenApp')}
-          </a>
+        </div>
+        <div className="mt-4 rounded-xl border border-gold/25 bg-night/35 p-4 text-left md:hidden">
+          <h3 className="text-sm font-semibold text-gold-light">{t('dnPhoneTitle')}</h3>
+          <ol className="mt-2 list-decimal space-y-1 pl-5 text-sm leading-relaxed text-ink">
+            {PHONE_STEPS.map((key) => (
+              <li key={key}>{t(key)}</li>
+            ))}
+          </ol>
+          {ios ? (
+            <div className="mt-3 flex flex-wrap items-center gap-2">
+              <span className="w-full text-xs text-muted">{t('dnOpenWith')}</span>
+              {donation.iosApps.map((app) => (
+                <a key={app.name} href={app.url} onClick={copy} className="btn-lotus">
+                  {app.name}
+                </a>
+              ))}
+            </div>
+          ) : null}
+          <p className="mt-3 text-xs leading-relaxed text-muted">{t('dnLinkNote')}</p>
         </div>
         <p className="mt-5 font-[family-name:var(--font-tamil)] text-lg font-bold text-gold-light" lang="ta">
           {t('tagline')}

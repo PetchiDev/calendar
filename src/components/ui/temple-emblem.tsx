@@ -15,9 +15,9 @@ export const TempleEmblem = ({ className, label }: TempleEmblemProps) => (
     </g>
     <image href={chakraDataUri('gold')} x="130" y="84" width="46" height="46" />
     <g fill="none" strokeLinecap="round" strokeLinejoin="round" transform="translate(62 54) scale(0.76)">
-      <path d="M24 12V64A26 26 0 0 0 76 64V12" stroke="#fffdf5" strokeWidth="13" />
-      <path d="M50 78V28" stroke="#c8102e" strokeWidth="9" />
-      <path d="M38 101Q50 93 62 101Q50 113 38 101Z" fill="#fffdf5" />
+      <path d="M14 20H86L74 90Q50 82 26 90Z" fill="#fffdf5" stroke="#fffdf5" strokeWidth="4" />
+      <circle cx="50" cy="108" r="8" fill="#fffdf5" />
+      <path d="M50 8C51 26 56.500 46 56.500 60C56.500 68 53.500 72.500 50 72.500C46.500 72.500 43.500 68 43.500 60C43.500 46 49 26 50 8Z" fill="#e0364c" />
     </g>
     <path d="M78 176h44l9 26H69Z" fill="#7b5714" stroke="#f3dc8f" />
     <path d="M60 202h80v12H60Z" fill="#a8832a" stroke="#f3dc8f" />

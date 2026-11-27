@@ -20,12 +20,11 @@ export const Thiruman = ({ title, grain, ...props }: ThirumanProps) => {
           <feComposite in="SourceGraphic" in2="speck" operator="out" />
         </filter>
       ) : null}
-      <g filter={grain ? `url(#${id})` : undefined} fill="none" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M24 12V64A26 26 0 0 0 76 64V12" stroke="#c9b68e" strokeWidth="15.500" />
-        <path data-draw="u" pathLength={1} d="M24 12V64A26 26 0 0 0 76 64V12" stroke="#fffdf5" strokeWidth="13" />
-        <path d="M38 101Q50 93 62 101Q50 113 38 101Z" fill="#fffdf5" stroke="#c9b68e" strokeWidth="1.200" data-draw="base" />
-        <path data-draw="line" pathLength={1} d="M50 78V28" stroke="#c8102e" strokeWidth="9" />
+      <g filter={grain ? `url(#${id})` : undefined} strokeLinejoin="round">
+        <path data-draw="u" d="M14 20H86L74 90Q50 82 26 90Z" fill="#fffdf5" stroke="#fffdf5" strokeWidth="4" />
+        <circle data-draw="base" cx="50" cy="108" r="8" fill="#fffdf5" />
       </g>
+      <path data-draw="line" d="M50 8C51 26 56.500 46 56.500 60C56.500 68 53.500 72.500 50 72.500C46.500 72.500 43.500 68 43.500 60C43.500 46 49 26 50 8Z" fill="#e0364c" />
     </svg>
   );
 };
@@ -242,8 +241,9 @@ export const GopuramCrest = ({ title, ...props }: EmblemProps) => {
       ))}
       <g transform="translate(138 26) scale(0.24)" fill="none" strokeLinecap="round" strokeLinejoin="round">
         <circle cx="50" cy="58" r="66" fill="#3b0a0a" stroke="#d4af37" strokeWidth="5" />
-        <path d="M24 12V64A26 26 0 0 0 76 64V12" stroke="#fffdf5" strokeWidth="13" />
-        <path d="M50 78V28" stroke="#c8102e" strokeWidth="9" />
+        <path d="M14 20H86L74 90Q50 82 26 90Z" fill="#fffdf5" stroke="#fffdf5" strokeWidth="4" />
+        <circle cx="50" cy="108" r="8" fill="#fffdf5" />
+        <path d="M50 8C51 26 56.500 46 56.500 60C56.500 68 53.500 72.500 50 72.500C46.500 72.500 43.500 68 43.500 60C43.500 46 49 26 50 8Z" fill="#e0364c" />
       </g>
     </svg>
   );

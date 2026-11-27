@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
+import { analyticsEnabled } from '@/lib/analytics';
 import { useT } from '@/lib/i18n';
 import { scrollToTop } from '@/lib/scroll';
 import { ReplayIcon } from '@/components/ui/icons';
@@ -34,6 +35,7 @@ export const SiteFooter = ({ onReplay }: { onReplay: () => void }) => {
           <p>{t('footerSource')}</p>
           <p>{t('footerMethod')}</p>
           <p>{t('confirmNote')}</p>
+          {analyticsEnabled ? <p>{t('analyticsNote')}</p> : null}
           <p>
             {t('photoCredit')}: {BACKDROP_CREDIT.label}.{' '}
             <a href={BACKDROP_CREDIT.href} target="_blank" rel="noreferrer noopener" className="inline-block py-1.5 underline decoration-gold/50 underline-offset-2 hover:text-gold-light">
