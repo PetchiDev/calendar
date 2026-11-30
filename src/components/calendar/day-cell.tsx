@@ -90,6 +90,7 @@ export const DayCell = memo(({ iso, view, firstInPage }: DayCellProps) => {
       ) : null}
       <span className="cell__foot">
         <MoonPhase phase={moonPhaseOf(day.t)} size={11} />
+        {isToday ? <span className="cell__chip cell__today">{t('isToday')}</span> : null}
         {sign.govinda ? (
           <span className="cell__chip" style={{ background: '#d4af37', color: '#1a237e' }}>
             <span className="cell__label">{t('govinda')}</span>

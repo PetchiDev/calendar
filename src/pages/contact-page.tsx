@@ -3,6 +3,9 @@ import emailjs from '@emailjs/browser';
 import { useForm } from 'react-hook-form';
 import siteConfig from '@/data/site-config.json';
 import { UI, useT, type UiKey } from '@/lib/i18n';
+import { useCopy } from '@/lib/use-copy';
+import { useCalendarStore } from '@/store/use-calendar-store';
+import { UpiPayButton } from '@/components/donation/upi-pay-button';
 import { Lotus } from '@/components/emblems/emblems';
 import { PageShell } from '@/components/layout/page-shell';
 
@@ -25,22 +28,11 @@ const mail = siteConfig.emailjs;
 const mailReady = Boolean(mail.serviceId && mail.templateId && mail.publicKey);
 const donation = siteConfig.donation;
 const PHONE_STEPS: UiKey[] = ['dnStep1', 'dnStep2', 'dnStep3'];
-const isIos = () => /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 
 const Donation = () => {
   const t = useT();
-  const [copied, setCopied] = useState(false);
-  const [ios] = useState(isIos);
-
-  const copy = async () => {
-    try {
-      await navigator.clipboard.writeText(donation.upiId);
-      setCopied(true);
-      window.setTimeout(() => setCopied(false), 1800);
-    } catch {
-      setCopied(false);
-    }
-  };
+  const [copied, copy] = useCopy(donation.upiId);
+  const ta = useCalendarStore((s) => s.lang) === 'ta';
 
   return (
     <section id="donate" className="silk mt-8 grid grid-cols-1 items-center gap-6 p-5 md:grid-cols-[260px_minmax(0,1fr)] md:gap-10 md:p-8" aria-labelledby="donate-title">
@@ -60,6 +52,7 @@ const Donation = () => {
             <span className="text-muted">{t('dnUpiLabel')}: </span>
             <span className="font-semibold text-thiruman">{donation.upiId}</span>
           </span>
+          <UpiPayButton />
           <button type="button" onClick={copy} className="btn-chip text-gold-light" aria-live="polite">
             {copied ? t('slCopied') : t('dnCopy')}
           </button>
@@ -71,19 +64,9 @@ const Donation = () => {
               <li key={key}>{t(key)}</li>
             ))}
           </ol>
-          {ios ? (
-            <div className="mt-3 flex flex-wrap items-center gap-2">
-              <span className="w-full text-xs text-muted">{t('dnOpenWith')}</span>
-              {donation.iosApps.map((app) => (
-                <a key={app.name} href={app.url} onClick={copy} className="btn-lotus">
-                  {app.name}
-                </a>
-              ))}
-            </div>
-          ) : null}
           <p className="mt-3 text-xs leading-relaxed text-muted">{t('dnLinkNote')}</p>
         </div>
-        <p className="mt-5 font-[family-name:var(--font-tamil)] text-lg font-bold text-gold-light" lang="ta">
+        <p className={`mt-5 font-bold text-gold-light [overflow-wrap:anywhere] ${ta ? 'font-[family-name:var(--font-tamil)] text-lg' : 'font-display text-xl'}`} lang={ta ? 'ta' : 'sa-Latn'}>
           {t('tagline')}
         </p>
       </div>

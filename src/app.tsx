@@ -66,7 +66,12 @@ const Shell = () => {
       scrollToTop(true);
       return undefined;
     }
-    const raf = requestAnimationFrame(() => scrollToId(target, true));
+    let tries = 0;
+    let raf = requestAnimationFrame(function seek() {
+      if (document.getElementById(target)) scrollToId(target, true);
+      else if ((tries += 1) < 180) raf = requestAnimationFrame(seek);
+      else scrollToTop(true);
+    });
     return () => cancelAnimationFrame(raf);
   }, [location.key, location.state]);
 

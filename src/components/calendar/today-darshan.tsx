@@ -6,6 +6,7 @@ import { loadDetails, type Details } from '@/lib/load-details';
 import { readStore, writeStore } from '@/lib/scroll';
 import { clock, clockRange, dayWindows } from '@/lib/sun';
 import { localizeDateText, longDate, MONTHS_SHORT_EN, MONTHS_TA, tithiLabel } from '@/lib/tamil-date';
+import { dayTithi, tithiWindow } from '@/lib/tithi';
 import { useCalendarStore } from '@/store/use-calendar-store';
 import { Chakra, Kuthuvilakku, MoonPhase, ThirumanMark } from '@/components/emblems/emblems';
 import { moonPhaseOf } from '@/lib/tamil-date';
@@ -13,10 +14,10 @@ import { LotusButton } from '@/components/landing/temple-hero';
 
 const LAMP_KEY = 'svdp.lamp';
 
-const Row = ({ label, value }: { label: string; value: string }) => (
-  <div className="flex items-baseline justify-between gap-3 border-b border-gold/15 py-1">
+const Row = ({ label, value, wide }: { label: string; value: string; wide?: boolean }) => (
+  <div className={`flex items-baseline justify-between gap-3 border-b border-gold/15 py-1 ${wide ? 'col-span-full' : ''}`}>
     <dt className="text-xs text-muted">{label}</dt>
-    <dd className="whitespace-nowrap text-right text-sm">{value}</dd>
+    <dd className={`text-right text-sm ${wide ? '' : 'whitespace-nowrap'}`}>{value}</dd>
   </div>
 );
 
@@ -77,6 +78,7 @@ export const TodayDarshan = () => {
             <Row label={t('yamagandam')} value={time(clockRange(windows.yama))} />
             <Row label={t('kuligai')} value={time(clockRange(windows.kuligai))} />
             <Row label={t('nakshatram')} value={lang === 'ta' ? day.nt : day.n} />
+            <Row wide label={`${t('tithiTime')} · ${tithiLabel(day.t, lang)}`} value={time(tithiWindow(dayTithi(iso, day.t)))} />
           </dl>
           <p className="mt-1 text-[0.68rem] text-muted">{t('chennaiNote')}</p>
           {titles.length ? (

@@ -86,9 +86,9 @@ export const TempleHero = ({ petals }: { petals: boolean }) => {
       <div className="relative mx-auto grid w-full max-w-[1400px] flex-1 items-center gap-8 px-4 pb-24 pt-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:px-8 lg:pb-12">
         <div className="text-center">
           <div className="flex items-end justify-center gap-4 sm:gap-8">
-            <Shanku data-hero="shanku" title="Shanku" className="h-20 w-auto drop-shadow-[0_0_14px_rgb(255_179_71/0.55)] sm:h-28" />
-            <Thiruman data-hero="thiruman" grain title="Thiruman" className="h-24 w-auto drop-shadow-[0_0_18px_rgb(255_253_245/0.4)] sm:h-36" />
             <ChakraEmblem data-hero="chakra" spin title="Sudarshana Chakra" className="h-20 w-auto drop-shadow-[0_0_14px_rgb(255_179_71/0.55)] sm:h-28" />
+            <Thiruman data-hero="thiruman" grain title="Thiruman" className="h-24 w-auto drop-shadow-[0_0_18px_rgb(255_253_245/0.4)] sm:h-36" />
+            <Shanku data-hero="shanku" title="Shanku" className="h-20 w-auto drop-shadow-[0_0_14px_rgb(255_179_71/0.55)] sm:h-28" />
           </div>
           <h1 data-hero="title" className="shimmer-sweep mt-5 font-[family-name:var(--font-title)] text-[1.9rem] font-bold leading-tight sm:text-5xl xl:text-6xl">
             {t('appName')}

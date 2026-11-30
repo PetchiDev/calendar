@@ -19,9 +19,9 @@ export const PageShell = ({ title, lead, children }: PageShellProps) => {
     <div className="relative z-10 mx-auto min-h-[100vh] min-h-[100svh] w-full max-w-[1300px] px-3 pb-[var(--space-section)] pt-[calc(var(--header-h)+28px)] md:px-6">
       <header className="mx-auto max-w-3xl text-center">
         <div className="flex items-end justify-center gap-4" aria-hidden="true">
-          <Shanku className="h-12 w-auto md:h-14" />
-          <Thiruman className="h-14 w-auto md:h-16" />
           <ChakraEmblem className="h-12 w-auto md:h-14" />
+          <Thiruman className="h-14 w-auto md:h-16" />
+          <Shanku className="h-12 w-auto md:h-14" />
         </div>
         <h1 className="text-gold-sheen mt-4 text-balance font-display text-4xl font-bold leading-tight md:text-5xl">{title}</h1>
         {lead ? <p className="mx-auto mt-3 max-w-2xl text-pretty text-sm leading-relaxed text-ink/90 md:text-base">{lead}</p> : null}

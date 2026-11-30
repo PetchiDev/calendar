@@ -57,8 +57,8 @@ export const TempleIntro = ({ onDone, onPetals }: TempleIntroProps) => {
       tl.fromTo(pick('[data-hero="thiruman"] [data-draw="line"]'), { scaleY: 0, opacity: 0, transformOrigin: '50% 100%' }, { scaleY: 1, opacity: 1, duration: 0.5, ease: 'power1.out' }, 1.9);
       tl.fromTo(pick('[data-hero="thiruman"] [data-draw="base"]'), { opacity: 0 }, { opacity: 1, duration: 0.3 }, 1.9);
 
-      tl.fromTo(pick('[data-hero="shanku"]'), { x: -90, opacity: 0 }, { x: 0, opacity: 1, duration: 1 }, 2);
-      tl.fromTo(pick('[data-hero="chakra"]'), { x: 90, opacity: 0 }, { x: 0, opacity: 1, duration: 1 }, 2);
+      tl.fromTo(pick('[data-hero="chakra"]'), { x: -90, opacity: 0 }, { x: 0, opacity: 1, duration: 1 }, 2);
+      tl.fromTo(pick('[data-hero="shanku"]'), { x: 90, opacity: 0 }, { x: 0, opacity: 1, duration: 1 }, 2);
 
       tl.fromTo(pick('[data-hero="lamp-left"] [data-lamp="flames"]'), { opacity: 0 }, { opacity: 1, duration: 0.5 }, 2.5);
       tl.fromTo(pick('[data-hero="lamp-right"] [data-lamp="flames"]'), { opacity: 0 }, { opacity: 1, duration: 0.5 }, 3);

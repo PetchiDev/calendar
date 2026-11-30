@@ -1,0 +1,11 @@
+*.local
+donations.local
+promo.local
+backups
+dist
+.claude
+screenshots
+tsconfig.tsbuildinfo
+.env
+.env.*
+!.env.example

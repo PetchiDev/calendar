@@ -8,6 +8,7 @@ import { loadDetails, type Details } from '@/lib/load-details';
 import { localizeDateText, longDate, tagLabel, tithiLabel } from '@/lib/tamil-date';
 import { useCalendarStore } from '@/store/use-calendar-store';
 import { clock, clockRange, dayWindows } from '@/lib/sun';
+import { dayTithi, tithiWindow } from '@/lib/tithi';
 import { useMediaQuery } from '@/hooks/use-media-query';
 import { CloseIcon } from '@/components/ui/icons';
 import { Chakra, Kuthuvilakku } from '@/components/emblems/emblems';
@@ -103,6 +104,13 @@ const DayContent = ({ iso, details }: { iso: string; details: Details }) => {
   }, [details, filters, iso]);
 
   if (!day) return null;
+  if (day.c) {
+    return (
+      <div className="p-4">
+        <p className="rounded-xl border border-gold/25 bg-night/35 p-4 text-sm leading-relaxed text-ink/90">{t('calcDayNote')}</p>
+      </div>
+    );
+  }
   const note = pick(detail ?? {}, 'note', lang);
   const parana = pick(detail ?? {}, 'parana_note', lang);
   const templeEntries = [...groups.byTemple.entries()];
@@ -290,6 +298,10 @@ const DateDetailPanel = () => {
                       <div>
                         <dt className="text-muted">{t('nakshatram')}</dt>
                         <dd>{lang === 'ta' ? day.nt : day.n}</dd>
+                      </div>
+                      <div className="col-span-2">
+                        <dt className="text-muted">{t('tithiTime')}</dt>
+                        <dd>{time(tithiWindow(dayTithi(day.d, day.t)))}</dd>
                       </div>
                       {windows ? (
                         <>

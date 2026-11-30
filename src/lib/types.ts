@@ -35,6 +35,7 @@ export interface DayEntry {
   tp: number;
   tags: string[];
   e: IndexEvent[];
+  c?: number;
 }
 
 export interface MonthMeta {
@@ -50,6 +51,7 @@ export interface MonthMeta {
   lunar_ta: string;
   subtitle_en: string;
   subtitle_ta: string;
+  calc?: boolean;
 }
 
 export interface TempleLore {

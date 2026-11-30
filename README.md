@@ -71,6 +71,7 @@ Scrolling is the browser's own. There is no smooth-scroll library and no scroll-
 | `src/data/alwars.ts` | The Azhwars and acharyas: birthplace, thirunakshatram, works, a short note in both languages. |
 | `src/data/slokas.ts` | The verses, their transliteration and meanings. |
 | `src/data/audio-manifest.json` | Audio for the verses. Add `"verse-id": "/media/audio/file.mp3"` under `tracks` and a player appears on that verse. It is empty now. |
+| `src/data/nityanusandhanam*.json` | The Nityānusandhānam verses. Generated from the PDF by a script; see the section below. |
 | `src/data/observances.ts` | Which days and periods the Important updates card treats as major or routine, and the note behind each (i) button. |
 | `src/data/site-config.json` | EmailJS settings for the contact form, the UPI ID and QR picture for donations, and an optional phone and address. |
 
@@ -103,6 +104,23 @@ The date logic lives in `src/lib/observances.ts` and has unit tests:
 npm test
 ```
 
+## Nityānusandhānam
+
+The Slokas page has a section with the whole daily recitation book: 36 parts and 600 verses, from Tiruppallāṇḍu to Śrī Deśika Maṅgalam. A visitor taps a part to open it.
+
+The text comes from the PDF "nityānusandhānam (vaḍagalai sampradāyam)", prepared by Sunder Kidambi and published on prapatti.com.
+
+- **English letters only.** That PDF prints the verses in English letters with marks, not in Tamil script, so the site shows them the same way. The book writes `z` for ழ, an underlined r (ṟ) for ற, an underlined l (ḻ) for ள and `q` for ஃ. The marks ⋆ and ‡ are also from the book.
+- **Generated files.** `scripts/build_nityanusandhanam.py` reads the PDF and writes `src/data/nityanusandhanam.json` (all the verses, loaded only when a part is opened) and `src/data/nityanusandhanam-index.json` (the list of the 36 parts). Do not edit these two files by hand.
+- **To rebuild** after a new edition of the PDF (needs `pip install pymupdf`):
+
+```bash
+python scripts/build_nityanusandhanam.py path/to/nityaanusandhaanam.pdf src/data/nityanusandhanam.json src/data/nityanusandhanam-index.json
+```
+
+- **What the converter leaves out or changes.** It leaves out page headers, page footers and the reading footnote. It corrects one verse number that the book prints twice (26 in the taniyan part becomes 27). The Tamil names of the 36 parts are not in the PDF; they are listed in the script.
+- **Rights.** The verses are ancient, but the book is prapatti.com's work. No reuse terms were found on that site. The section credits the book and links to the site; ask prapatti.com before a public launch.
+
 ## Contact form and donations
 
 The contact form sends through EmailJS straight from the browser. `emailjs` in `src/data/site-config.json` holds the service ID, the template ID and the public key. The form stays switched off until all three are filled in.
@@ -112,9 +130,15 @@ The contact form sends through EmailJS straight from the browser. `emailjs` in `
 - The address the messages go to is set in the EmailJS template, not in this project.
 - The form allows one message every 30 seconds per browser and has a hidden field that stops simple spam robots. If your EmailJS plan offers it, also restrict sending to the site's own domain in the EmailJS security settings.
 
-The donation card on the Contact page shows `public/images/donate/upi-qr.png` and the UPI ID from `donation` in `site-config.json`. To change them, replace the picture and edit that entry. On phones the card shows three steps: copy the UPI ID, open a UPI app, paste and pay. On an iPhone it also shows one button per app from `donation.iosApps`; each copies the ID and opens that app.
+The donation card on the Contact page shows `public/images/donate/upi-qr.png` and the UPI ID from `donation` in `site-config.json`. To change them, replace the picture and edit that entry. The footer of every other page shows a short version of the card on the right: the QR on its own (`public/images/donate/upi-qr-square.png`, cut from the same picture), one line of text, the UPI ID and a copy button. If you replace the QR picture, replace the square one too.
 
-There is no one-tap "pay now" link, on purpose. The UPI ID here is a personal one, and UPI apps refuse payment links to a personal ID, so the old "Open in a UPI app" button always ended in "payment failed". On an iPhone that link also opened WhatsApp without asking, because an iPhone has no UPI app chooser. A saved picture of the QR may also be limited to ₹2,000. A merchant UPI ID (Google Pay for Business, PhonePe Business and similar) has none of these limits; with one, a pay link per app can be added back.
+On phones both donation blocks show an **Open UPI app** button (`src/components/donation/upi-pay-button.tsx`):
+
+- **Android:** it opens the link in `donation.upiLink`, and the phone shows its own list of installed UPI apps.
+- **iPhone:** an iPhone has no such list and does not tell a website which apps are installed, so the button opens a sheet with the apps in `donation.iosApps` (Google Pay, PhonePe, Paytm) and "Other UPI app". Each one opens that app with the payment details filled in.
+- **Desktop:** the button is not shown; the QR and "Copy UPI ID" are.
+
+One limit cannot be fixed in code. The UPI ID here is a personal one, and UPI apps may refuse a payment that starts from a link to a personal ID (the donor sees "payment failed" and no money is taken). For that case the Contact page keeps three fallback steps: copy the UPI ID, open the app, paste and pay. A saved picture of the QR may also be limited to ₹2,000. A merchant UPI ID (Google Pay for Business, PhonePe Business and similar) has none of these limits; to switch, change `upiId`, `upiLink` and the two QR pictures.
 
 ## Google Analytics
 
@@ -150,6 +174,31 @@ Tithi, nakshatram, Tamil date and events come from the source calendar.
 Sunrise, sunset, Rahu kalam, Yamagandam and Kuligai are **calculated**, not taken from the source. `src/lib/sun.ts` works out sunrise and sunset for Chennai, then splits the daytime into eight equal parts in the usual weekday order. The calculated sunrise matches the source's parana start time to within 2 minutes on 28 of its 35 Ekadasis; on the other 7 the source gives a later parana time. The times are for Chennai only.
 
 Yogam and karanam are not in the source, so the site does not show them.
+
+### Tithi start and end times
+
+The source calendar names the tithi of each day but prints start and end times only for the 35 Ekadasi tithis. Today's Darshan and the day panel show a start and end time for every tithi:
+
+- **Ekadasi days** show the times printed in the source calendar. They are kept in `src/data/ekadasi-windows.json`, written by `python scripts/build_tithi_windows.py` from `events.json`. Run that script again whenever the calendar data is rebuilt; a unit test fails if the two drift apart.
+- **All other days** show times **calculated** in `src/lib/tithi.ts` from the positions of the Sun and the Moon (Meeus, *Astronomical Algorithms*). A tithi is one twelve-degree step of the Moon's distance from the Sun.
+- **How close the calculation is:** against the 35 printed Ekadasi windows the largest difference is 1.4 minutes, and the calculated tithi at Chennai sunrise equals the source's tithi on all 514 days. Unit tests check both (`npm test`).
+- Times are shown in Indian time. Other panchangams, above all Vakya panchangams, can differ from these by more than a few minutes.
+
+## Calendar navigation
+
+- The calendar opens at the current month. Earlier months stay hidden until the visitor presses the previous arrow or picks one in the month box, so nobody has to scroll past old months.
+- Each month card has large previous and next arrows on its left and right sides. The month box and its small arrows in the bar above do the same.
+- The chip before the month box shows today's date; tapping it returns to this month.
+- Today's cell has a white ring, a saffron glow and, on wider screens, a "Today" tag.
+
+### Months before the source calendar
+
+The source calendar starts on 17 November 2026 (Karthigai 1). So that visitors can look back, the site adds every day from 1 January 2026 up to 16 November 2026 with a **calculated** Tamil date, nakshatram and tithi (`src/lib/calculated-days.ts`, `src/lib/panchangam.ts`). These days carry no festivals, because the source has none for them; the month card and the day panel say so.
+
+- The Tamil month changes on the day the Sun enters the next sidereal sign before sunset in Chennai (Lahiri ayanamsa). The nakshatram and tithi are those at Chennai sunrise.
+- Checked against the source: run over the source calendar's own 514 days, the same calculation gives the source's Tamil date, nakshatram and tithi on every day, and the same 17 month starts. Unit tests keep this true.
+- To start earlier or later, change `CALCULATED_FROM` in `src/lib/calculated-days.ts`.
+- The Tamil year name before Chithirai 2026 (Visvavasu) is typed in that file; the source does not cover it.
 
 ## Where the page content comes from
 
@@ -244,8 +293,9 @@ All in headless Edge on Windows, in English and Tamil:
 - Layout shift on load and while scrolling: 0.00 on every page at desktop and phone size.
 - The calendar: no blank month while scrolling, and the Chakra badge is a true circle at every cell size.
 - The Important updates strip in 32 combinations of eight dates and seven screen sizes: every item and every (i) note stays inside the screen, and focus returns to the button when a note is closed.
-- The donation card as an Android phone, an iPhone, a tablet and a desktop: no `upi://` link left, the copy button fills the clipboard, and the iPhone app buttons copy the ID. Not tried on a real phone.
-- `npm test`: 11 unit tests for the date logic behind the Important updates card.
+- The donation blocks as an Android phone, an iPhone and a desktop: the Open UPI app button carries the right link on Android, the iPhone sheet lists the right app links, and the copy button fills the clipboard. Not tried on a real phone, and a browser test cannot show whether an app accepts the payment.
+- `npm test`: 22 unit tests: 11 for the date logic behind the Important updates card, 6 for the tithi times and 5 for the calculated earlier months.
+- Nityānusandhānam: every glyph the PDF draws was counted against what the converter read (all letters match), six passages were compared with the printed page by eye, and all 36 parts were opened in the browser and compared with the data verse by verse.
 
 Not checked: real phones, Safari, Firefox, screen readers.
 

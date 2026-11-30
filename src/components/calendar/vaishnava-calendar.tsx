@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent, type MouseEvent, type PointerEvent, type TouchEvent } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent, type MouseEvent, type PointerEvent, type TouchEvent } from 'react';
 import { dayMap, filtersActive, FIRST_DATE, LAST_DATE, pageIndexForDate, pagesFor } from '@/lib/calendar-data';
 import { addDays } from '@/lib/date-utils';
 import { longDate } from '@/lib/tamil-date';
@@ -39,12 +39,22 @@ export const VaishnavaCalendar = () => {
   const t = useT();
   const pages = useMemo(() => pagesFor(view), [view]);
   const stack = useRef<HTMLDivElement>(null);
+  const [firstShown, setFirstShown] = useState(() => pageIndexForDate(view, inRange(todayIso)));
+  const firstRef = useRef(firstShown);
+  const reveal = useRef<{ index: number; focusIso?: string } | null>(null);
+  firstRef.current = firstShown;
   const lastTile = useRef<HTMLElement | null>(null);
   const touchStart = useRef<{ x: number; y: number } | null>(null);
 
   const jump = useCallback(
-    (index: number, immediate = false) => {
+    (index: number, immediate = false, focusIso?: string) => {
       const next = Math.max(0, Math.min(pagesFor(useCalendarStore.getState().view).length - 1, index));
+      if (next < firstRef.current) {
+        reveal.current = { index: next, focusIso };
+        setActiveIndex(next);
+        setFirstShown(next);
+        return;
+      }
       const el = stack.current?.querySelector<HTMLElement>(`[data-page="${next}"]`);
       if (!el) return;
       setActiveIndex(next);
@@ -52,6 +62,18 @@ export const VaishnavaCalendar = () => {
     },
     [setActiveIndex],
   );
+
+  useLayoutEffect(() => {
+    const want = reveal.current;
+    if (!want) return;
+    reveal.current = null;
+    scrollToEl(stack.current?.querySelector<HTMLElement>(`[data-page="${want.index}"]`), true);
+    if (want.focusIso) stack.current?.querySelector<HTMLElement>(`[data-iso="${want.focusIso}"]`)?.focus({ preventScroll: true });
+  }, [firstShown]);
+
+  useEffect(() => {
+    setActiveIndex(firstRef.current);
+  }, [setActiveIndex]);
 
   useEffect(() => {
     const root = stack.current;
@@ -126,7 +148,7 @@ export const VaishnavaCalendar = () => {
       window.removeEventListener('resize', schedule);
       stages.forEach(clearLeaf);
     };
-  }, [pages, reduced, setActiveIndex]);
+  }, [pages, firstShown, reduced, setActiveIndex]);
 
   useEffect(() => {
     const deep = new URLSearchParams(window.location.search).get('date');
@@ -147,6 +169,7 @@ export const VaishnavaCalendar = () => {
       const state = useCalendarStore.getState();
       const current = pagesFor(state.view)[state.activeIndex];
       const idx = pageIndexForDate(next, inRange(state.selectedDate ?? current?.start ?? FIRST_DATE));
+      setFirstShown(Math.min(idx, pageIndexForDate(next, inRange(state.todayIso))));
       setView(next);
       setActiveIndex(idx);
       requestAnimationFrame(() => requestAnimationFrame(() => jump(idx, true)));
@@ -195,7 +218,7 @@ export const VaishnavaCalendar = () => {
       armDate(iso);
       const cell = stack.current?.querySelector<HTMLElement>(`[data-iso="${iso}"]`);
       cell?.focus({ preventScroll: true });
-      if (idx !== state.activeIndex) jump(idx);
+      if (idx !== state.activeIndex) jump(idx, false, iso);
       else cell?.scrollIntoView({ block: 'nearest', behavior: reduced ? 'instant' : 'smooth' });
     },
     [armDate, jump, reduced],
@@ -274,9 +297,7 @@ export const VaishnavaCalendar = () => {
             if (iso) armDate(iso);
           }}
         >
-          {pages.map((page, i) => (
-            <MonthLeaf key={page.key} page={page} index={i} />
-          ))}
+          {pages.map((page, i) => (i < firstShown ? null : <MonthLeaf key={page.key} page={page} index={i} last={i === pages.length - 1} onJump={jump} />))}
         </div>
         <aside className="silk sticky top-[calc(var(--header-h)+66px)] mt-9 hidden h-[min(46rem,calc(100svh-var(--header-h)-90px))] flex-col p-5 xl:flex">
           <UpcomingList onPick={pickUpcoming} />

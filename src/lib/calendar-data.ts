@@ -2,11 +2,19 @@ import dayIndexJson from '@/data/day-index.json';
 import monthIndexJson from '@/data/month-index.json';
 import templesJson from '@/data/temples.json';
 import type { CalendarPage, DayEntry, EventType, Filters, IndexEvent, MonthMeta, Temple, ViewMode } from './types';
+import { buildCalculated, CALCULATED_FROM } from './calculated-days';
 import { addDays, dayOfMonth, monthOf, startOfWeek, weekdayIndex, yearOf } from './date-utils';
 import { MONTHS_EN, MONTHS_SHORT_EN, MONTHS_TA, shortDate } from './tamil-date';
 
-export const dayList = dayIndexJson as unknown as DayEntry[];
-export const monthMetas = monthIndexJson as unknown as MonthMeta[];
+const sourceDays = dayIndexJson as unknown as DayEntry[];
+const sourceMetas = monthIndexJson as unknown as MonthMeta[];
+
+export const SOURCE_FIRST_DATE = sourceDays[0].d;
+
+const earlier = buildCalculated(sourceDays, sourceMetas, CALCULATED_FROM, addDays(SOURCE_FIRST_DATE, -1));
+
+export const dayList = [...earlier.days, ...sourceDays];
+export const monthMetas = [...earlier.metas, ...sourceMetas];
 export const temples = templesJson as unknown as Temple[];
 
 export const dayMap = new Map(dayList.map((d) => [d.d, d]));

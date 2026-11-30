@@ -1,0 +1,218 @@
+[
+  {
+    "id": "periyazvar-tirumozi-ttaniyangal",
+    "title": "periyāzvār tirumozi ttaniyangaḻ",
+    "titleTa": "பெரியாழ்வார் திருமொழித் தனியன்கள்",
+    "verses": 3
+  },
+  {
+    "id": "tiruppallandu",
+    "title": "tiruppallāṇḍu",
+    "titleTa": "திருப்பல்லாண்டு",
+    "verses": 12
+  },
+  {
+    "id": "tiruppalliyezucci",
+    "title": "tiruppaḻḻiyezucci",
+    "titleTa": "திருப்பள்ளியெழுச்சி",
+    "verses": 10
+  },
+  {
+    "id": "tiruppavai",
+    "title": "tiruppāvai",
+    "titleTa": "திருப்பாவை",
+    "verses": 30
+  },
+  {
+    "id": "venneyyalainda",
+    "title": "veṇṇeyyaḻainda",
+    "titleTa": "வெண்ணெயளைந்த",
+    "verses": 10
+  },
+  {
+    "id": "tirumanjanakalattil-serttu-anusandhikkum-pasurangal",
+    "title": "tirumañjanakālattil śērttu anusandhikkum pāśuraṅgaḻ",
+    "titleTa": "திருமஞ்சன காலத்தில் சேர்த்து அனுசந்திக்கும் பாசுரங்கள்",
+    "verses": 6
+  },
+  {
+    "id": "anirai",
+    "title": "ānirai",
+    "titleTa": "ஆநிரை",
+    "verses": 10
+  },
+  {
+    "id": "indiranodu",
+    "title": "indiranōḍu",
+    "titleTa": "இந்திரனோடு",
+    "verses": 10
+  },
+  {
+    "id": "senniyongu",
+    "title": "śenniyōṅgu",
+    "titleTa": "சென்னியோங்கு",
+    "verses": 11
+  },
+  {
+    "id": "amalanadi-piran",
+    "title": "amalanādi pirān",
+    "titleTa": "அமலனாதிபிரான்",
+    "verses": 10
+  },
+  {
+    "id": "kanninun-siruttambu",
+    "title": "kaṇṇinuṇ śiṟuttāmbu",
+    "titleTa": "கண்ணிநுண் சிறுத்தாம்பு",
+    "verses": 11
+  },
+  {
+    "id": "tiruvaymozi-ttaniyangal",
+    "title": "tiruvāymozi ttaniyangaḻ",
+    "titleTa": "திருவாய்மொழித் தனியன்கள்",
+    "verses": 6
+  },
+  {
+    "id": "uyarvara",
+    "title": "uyarvaṟa",
+    "titleTa": "உயர்வற",
+    "verses": 11
+  },
+  {
+    "id": "vidumin",
+    "title": "vīḍumin",
+    "titleTa": "வீடுமின்",
+    "verses": 11
+  },
+  {
+    "id": "kilaroli",
+    "title": "kiḻaroḻi",
+    "titleTa": "கிளரொளி",
+    "verses": 11
+  },
+  {
+    "id": "ozivil-kalam",
+    "title": "ozivil kālam",
+    "titleTa": "ஒழிவில் காலம்",
+    "verses": 11
+  },
+  {
+    "id": "onrundevum",
+    "title": "onṟundēvum",
+    "titleTa": "ஒன்றும் தேவும்",
+    "verses": 11
+  },
+  {
+    "id": "aravamude",
+    "title": "ārāvamudē",
+    "titleTa": "ஆராவமுதே",
+    "verses": 11
+  },
+  {
+    "id": "ulagam-unda",
+    "title": "ulagam uṇḍa",
+    "titleTa": "உலகம் உண்ட",
+    "verses": 11
+  },
+  {
+    "id": "kangulum-pagalum",
+    "title": "kaṅgulum pagalum",
+    "titleTa": "கங்குலும் பகலும்",
+    "verses": 11
+  },
+  {
+    "id": "nedumarkadimai",
+    "title": "neḍumāṟkaḍimai",
+    "titleTa": "நெடுமாற்கடிமை",
+    "verses": 11
+  },
+  {
+    "id": "malai-nanni",
+    "title": "mālai naṇṇi",
+    "titleTa": "மாலை நண்ணி",
+    "verses": 11
+  },
+  {
+    "id": "suzvisumbu",
+    "title": "śūzviśumbu",
+    "titleTa": "சூழ்விசும்பு",
+    "verses": 11
+  },
+  {
+    "id": "muniye",
+    "title": "muniyē",
+    "titleTa": "முனியே",
+    "verses": 11
+  },
+  {
+    "id": "iramanusa-nurrandadi",
+    "title": "irāmānuśa nūṟṟandādi",
+    "titleTa": "இராமானுச நூற்றந்தாதி",
+    "verses": 108
+  },
+  {
+    "id": "varanamayiram",
+    "title": "vāraṇamāyiram",
+    "titleTa": "வாரணமாயிரம்",
+    "verses": 11
+  },
+  {
+    "id": "nalayira-divya-ppirabanda-ttaniyangal",
+    "title": "nālāyira divya ppirabanda ttaniyangaḻ",
+    "titleTa": "நாலாயிர திவ்யப் பிரபந்தத் தனியன்கள்",
+    "verses": 46
+  },
+  {
+    "id": "adaikkalappattu",
+    "title": "aḍaikkalappattu",
+    "titleTa": "அடைக்கலப்பத்து",
+    "verses": 11
+  },
+  {
+    "id": "mummanikkovai",
+    "title": "mummaṇikkōvai",
+    "titleTa": "மும்மணிக்கோவை",
+    "verses": 10
+  },
+  {
+    "id": "navamanimalai",
+    "title": "navamaṇimālai",
+    "titleTa": "நவமணிமாலை",
+    "verses": 10
+  },
+  {
+    "id": "adikarasangraham",
+    "title": "adikārasaṅgraham",
+    "titleTa": "அதிகார சங்கிரகம்",
+    "verses": 56
+  },
+  {
+    "id": "prabandasaram",
+    "title": "prabandasāram",
+    "titleTa": "பிரபந்த சாரம்",
+    "verses": 18
+  },
+  {
+    "id": "pillaiyandadi",
+    "title": "piḻḻaiyandādi",
+    "titleTa": "பிள்ளையந்தாதி",
+    "verses": 20
+  },
+  {
+    "id": "sarrumurai",
+    "title": "śāṟṟumuṟai",
+    "titleTa": "சாற்றுமுறை",
+    "verses": 9
+  },
+  {
+    "id": "svami-nigamantamahadesikan-tirunal-pattu",
+    "title": "svāmi nigamāntamahādēśikan tirunāḻ pāṭṭu",
+    "titleTa": "ஸ்வாமி நிகமாந்த மஹாதேசிகன் திருநாள் பாட்டு",
+    "verses": 1
+  },
+  {
+    "id": "sridesikamangalam",
+    "title": "śrīdeśikamaṅgalam",
+    "titleTa": "ஸ்ரீ தேசிக மங்களம்",
+    "verses": 13
+  }
+]

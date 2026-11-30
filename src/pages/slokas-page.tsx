@@ -2,8 +2,10 @@ import { useState } from 'react';
 import audioManifest from '@/data/audio-manifest.json';
 import { VERSES, type Verse, type VerseKind } from '@/data/slokas';
 import { useT, type UiKey } from '@/lib/i18n';
+import { scrollToId } from '@/lib/scroll';
 import { useCalendarStore } from '@/store/use-calendar-store';
 import { PageShell } from '@/components/layout/page-shell';
+import { Nityanusandhanam } from '@/components/slokas/nityanusandhanam';
 
 const tracks = audioManifest.tracks as Record<string, string | undefined>;
 const hasAudio = Object.keys(tracks).length > 0;
@@ -86,12 +88,16 @@ export default function SlokasPage() {
             {t(item.label)}
           </button>
         ))}
+        <button type="button" onClick={() => scrollToId('nityanusandhanam')} className="btn-chip border-gold/70 text-gold-light">
+          {t('nyJump')} ↓
+        </button>
       </div>
       <ul className="mt-6 grid grid-cols-1 gap-4 lg:grid-cols-2">
         {rows.map((verse) => (
           <VerseCard key={verse.id} verse={verse} />
         ))}
       </ul>
+      <Nityanusandhanam />
       <div className="mx-auto mt-8 max-w-2xl space-y-1 text-center text-xs leading-relaxed text-muted">
         <p>{t('slReview')}</p>
         {hasAudio ? null : <p>{t('slAudioNone')}</p>}

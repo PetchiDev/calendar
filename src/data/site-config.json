@@ -9,12 +9,14 @@
   },
   "donation": {
     "upiId": "maaranfamily22-4@okaxis",
+    "upiLink": "upi://pay?pa=maaranfamily22-4@okaxis&pn=mech%20maaran&aid=uGICAgIC17JHDEA",
     "iosApps": [
-      { "name": "Google Pay", "url": "gpay://" },
-      { "name": "PhonePe", "url": "phonepe://" },
-      { "name": "Paytm", "url": "paytmmp://" }
+      { "name": "Google Pay", "prefix": "gpay://upi/pay" },
+      { "name": "PhonePe", "prefix": "phonepe://pay" },
+      { "name": "Paytm", "prefix": "paytmmp://upi/pay" }
     ],
     "qr": "/images/donate/upi-qr.png",
+    "qrSquare": "/images/donate/upi-qr-square.png",
     "qrWidth": 720,
     "qrHeight": 809
   },
